@@ -1364,3 +1364,13 @@ body::after { display: none; }
   .d-who b { white-space: normal; }
   .d-bar { justify-content: space-between; }
 }
+
+/* nav: keep one line between the hamburger breakpoint and wide desktops */
+.brand-name, .nav-links a { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1200px) {
+  .nav-links { gap: 0; }
+  .nav-links a { padding: 10px 9px; font-size: .88rem; }
+  .nav-links .nav-cta { margin-left: 4px; padding-inline: 14px; }
+  .brand-name { font-size: 1rem; }
+}
+@media (min-width: 901px) and (max-width: 1010px) { .nav-links a[href="#results"] { display: none; } }
