@@ -387,29 +387,58 @@
     $("#res-lead").textContent = R.lead || "";
     $("#res-source").textContent = R.source || "";
     var fmt = function (v, d) { return (+v).toFixed(d || 0); };
-    grid.innerHTML = R.stats.map(function (st) {
-      var p = byId(st.project);
-      return '<article class="res-card' + (st.big ? " big" : "") + '">' +
-        (st.big && (st.bg || p) ? '<div class="res-bg" aria-hidden="true" style="background-image:url(\'' + esc(st.bg || p.thumbnail) + '\')"></div>' : "") +
-        '<p class="res-label">' + esc(st.label) + "</p>" +
-        '<p class="res-num"><span class="res-v" data-v="' + esc(st.value) + '" data-d="' + (st.decimals || 0) + '">' + fmt(st.value, st.decimals) + "</span><span class=\"res-u\">" + esc(st.unit || "") + "</span></p>" +
-        '<p class="res-note">' + esc(st.note || "") + "</p>" +
+    function viz(st) {
+      var v = +st.value;
+      if (st.viz === "bars") {
+        var max = Math.max(v, 1), w = function (x) { return (x / max * 100).toFixed(2) + "%"; };
+        return '<div class="rv-bars" role="img" aria-label="$1 spent, $' + fmt(v, 2) + ' back">' +
+          '<div class="rv-row"><span class="rv-k">Spent</span><span class="rv-track"><i class="rv-fill spend" style="--w:' + w(1) + '"></i></span><span class="rv-n">$1</span></div>' +
+          '<div class="rv-row"><span class="rv-k">Back</span><span class="rv-track"><i class="rv-fill ret" style="--w:' + w(v) + '"></i></span><span class="rv-n">$' + fmt(v, 2) + "</span></div></div>";
+      }
+      if (st.viz === "dots") {
+        var n = Math.round(100 / v), dots = "";
+        for (var i = 0; i < n; i++) dots += '<i' + (i === n - 1 ? ' class="hit"' : "") + ' style="--i:' + i + '"></i>';
+        return '<div class="rv-dots" role="img" aria-label="About 1 in ' + n + ' viewers clicked"><span class="rv-grid">' + dots + '</span><span class="rv-cap">≈ 1 in ' + n + " viewers clicked</span></div>";
+      }
+      if (st.viz === "ring") {
+        var C = 2 * Math.PI * 42;
+        return '<div class="rv-ring" role="img" aria-label="' + fmt(v, 1) + '% watched past 3 seconds"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" style="--c:' + C.toFixed(1) + ";--o:" + (C * (1 - v / 100)).toFixed(1) + '"/></svg><span class="rv-cap">Past 3 sec</span></div>';
+      }
+      return "";
+    }
+    grid.innerHTML = R.stats.map(function (st, i) {
+      var p = st.project && byId(st.project);
+      return '<article class="res-card' + (st.big ? " big" : "") + (st.viz ? " v-" + st.viz : "") + '" style="--d:' + (i * 120) + 'ms">' +
+        (st.big ? '<span class="res-glow" aria-hidden="true"></span>' : "") +
+        '<div class="res-top"><p class="res-label">' + esc(st.label) + "</p>" + (st.badge ? '<span class="res-badge"><span class="rec" aria-hidden="true"></span>' + esc(st.badge) + "</span>" : "") + "</div>" +
+        '<div class="res-body"><div class="res-main"><p class="res-num"><span class="res-v" data-v="' + esc(st.value) + '" data-d="' + (st.decimals || 0) + '">' + fmt(st.value, st.decimals) + '</span><span class="res-u">' + esc(st.unit || "") + "</span></p>" +
+        '<p class="res-note">' + esc(st.note || "") + "</p></div>" + viz(st) + "</div>" +
         (p ? '<button type="button" class="res-ad" data-open-project="' + esc(p.id) + '"><img src="' + esc(p.thumbnail) + '" alt="" loading="lazy"><span><b>Watch the ad</b>' + esc(st.ad || p.shortTitle || p.title) + "</span></button>" : (st.ad ? '<p class="res-src"><span>' + esc(st.ad) + "</span></p>" : "")) +
         "</article>";
     }).join("");
     var nums = $$(".res-v", grid);
-    if (reduce || !("IntersectionObserver" in window)) return;
+    function play() {
+      grid.classList.add("in");
+      if (reduce) return;
+      var t0 = null, dur = 1600;
+      setTimeout(function () {
+        (function step(t) {
+          if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
+          nums.forEach(function (n) { n.textContent = fmt(+n.getAttribute("data-v") * e, +n.getAttribute("data-d")); });
+          if (k < 1) requestAnimationFrame(step); else grid.classList.add("done");
+        })(performance.now());
+      }, 250);
+    }
+    if (reduce || !("IntersectionObserver" in window)) { grid.classList.add("in", "done"); return; }
+    grid.classList.add("pre");
     nums.forEach(function (n) { n.textContent = fmt(0, +n.getAttribute("data-d")); });
-    var io = new IntersectionObserver(function (en) {
-      if (!en[0].isIntersecting) return; io.disconnect();
-      var t0 = null, dur = 1400;
-      (function step(t) {
-        if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-        nums.forEach(function (n) { n.textContent = fmt(+n.getAttribute("data-v") * e, +n.getAttribute("data-d")); });
-        if (k < 1) requestAnimationFrame(step);
-      })(performance.now());
-    }, { threshold: 0.3 });
+    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); play(); } }, { threshold: 0.2 });
     io.observe(grid);
+    /* cursor spotlight on fine pointers */
+    if (mm("(hover: hover) and (pointer: fine)")) grid.addEventListener("pointermove", function (e) {
+      var c = e.target.closest && e.target.closest(".res-card"); if (!c) return;
+      var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+    }, { passive: true });
   })();
 
 

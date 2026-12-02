@@ -43,13 +43,13 @@ window.PORTFOLIO = {
   results: {
     lead: "An 8-figure e-commerce brand put my AI video ads into its Black Friday / Cyber Monday testing campaign on Meta. These are the best results from that test.",
     stats: [
-      { value: 10.97, decimals: 2, unit: "×", label: "Return on ad spend", ad: "Black Friday urgency ad · hook 4",
+      { value: 10.97, decimals: 2, unit: "×", label: "Return on ad spend", viz: "bars", badge: "Top performer", ad: "Black Friday urgency ad · hook 4",
         note: "Every $1 spent on this ad brought back $10.97 in sales.", big: true },
-      { value: 6.67, decimals: 2, unit: "%", label: "Click-through rate", ad: "Holiday gift-list UGC ad · hook 1",
+      { value: 6.67, decimals: 2, unit: "%", label: "Click-through rate", viz: "dots", ad: "Holiday gift-list UGC ad · hook 1",
         note: "Same ad also returned 3.11× ROAS." },
-      { value: 52.1, decimals: 1, unit: "%", label: "Hook rate", ad: "Holiday gift-list UGC ad · hook 3",
+      { value: 52.1, decimals: 1, unit: "%", label: "Hook rate", viz: "ring", ad: "Holiday gift-list UGC ad · hook 3",
         note: "More than half of viewers kept watching past the first 3 seconds." },
-      { value: 3.11, decimals: 2, unit: "×", label: "Return on ad spend", ad: "Holiday gift-list UGC ad · hook 1",
+      { value: 3.11, decimals: 2, unit: "×", label: "Return on ad spend", viz: "bars", ad: "Holiday gift-list UGC ad · hook 1",
         note: "An 86-second UGC story that still paid back three times over." }
     ],
     source: "Meta Ads, BFCM testing campaign for an 8-figure e-commerce brand, ads launched 15 and 22 November 2026. Each figure is the best-performing hook variation for that metric."
