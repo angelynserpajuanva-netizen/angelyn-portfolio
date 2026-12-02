@@ -28,7 +28,7 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <link rel="stylesheet" href="storyboard.css?v=1">
-<link rel="stylesheet" href="site.css?v=8">
+<link rel="stylesheet" href="site.css?v=9">
 <link rel="alternate" type="text/plain" title="LLM-readable portfolio" href="/llms.txt">
 <link rel="alternate" type="application/json" title="Portfolio data" href="/portfolio.json">
 <!--JSONLD-START-->
@@ -45,6 +45,7 @@
     <nav class="nav-links" id="nav-links" aria-label="Main">
       <a href="#work">Work</a>
       <a href="#films">Films</a>
+      <a href="#results">Results</a>
       <a href="#skills">Services</a>
       <a href="#about">About</a>
       <a href="#storyboard">Free storyboard</a>
@@ -91,7 +92,7 @@
       <div class="hw-bg" aria-hidden="true"><span>Stop the scroll</span><span>Stop the scroll</span><span>Stop the scroll</span></div>
       <div class="wrap hw-head">
         <div>
-          <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 01 / 11 · The first 3 seconds</span></p>
+          <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 01 / 12 · The first 3 seconds</span></p>
           <h2 id="hw-h" class="display">You get <em>3 seconds.</em><br>I make them count.</h2>
           <p class="hw-lede">Most ads lose people before the product even shows up. Here are 8 openings I've made, each one giving the viewer a reason not to scroll.</p>
         </div>
@@ -111,7 +112,7 @@
   <section class="section films" id="films" aria-labelledby="films-h">
     <div class="wrap">
       <header class="sec-head films-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 02 / 11 · Featured films</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 02 / 12 · Featured films</span></p>
         <h2 id="films-h" class="display">Three ads, <em>full screen.</em></h2>
         <p class="sec-sub">Each one plays as you reach it. Tap a film to hear it.</p>
       </header>
@@ -119,12 +120,25 @@
     <div class="films-list" id="films-list"></div>
   </section>
 
+  <!-- 2c. RESULTS -->
+  <section class="section results" id="results" aria-labelledby="res-h">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 03 / 12 · The results</span></p>
+        <h2 id="res-h" class="display">Real ad spend.<br><em>Real returns.</em></h2>
+        <p class="sec-sub" id="res-lead"></p>
+      </header>
+      <div class="res-grid" id="res-grid"></div>
+      <p class="res-source" id="res-source"></p>
+    </div>
+  </section>
+
   <!-- 3b. FOUR HOOKS, ONE AD -->
   <section class="section hooklab" id="hooklab" aria-labelledby="hl-h">
     <div class="wrap">
       <div class="hl-head">
         <header class="sec-head">
-          <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 03 / 11 · Hook testing for an 8-figure brand</span></p>
+          <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 04 / 12 · Hook testing for an 8-figure brand</span></p>
           <h2 id="hl-h" class="display">Same ad.<br><em>Four first impressions.</em></h2>
           <p class="sec-sub">Big brands don't guess which opening works. For Stepprs, every brief I delivered shipped as 4 hook variations, so the ad account could test all four and put the budget behind the winner.</p>
         </header>
@@ -146,7 +160,7 @@
   <section class="section anatomy" id="anatomy" aria-labelledby="an-h">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 04 / 11 · Inside one ad</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 05 / 12 · Inside one ad</span></p>
         <h2 id="an-h" class="display">The hook gets the stop.<br><em>The story gets the sale.</em></h2>
         <p class="sec-sub" id="an-sub"></p>
       </header>
@@ -167,7 +181,7 @@
   <section class="section work" id="work" aria-labelledby="work-h">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span id="work-count">Panel 05 / 11 · The proof</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span id="work-count">Panel 06 / 12 · The proof</span></p>
         <h2 id="work-h" class="display">Ads built <em>to sell.</em></h2>
         <p class="sec-sub">Paid-social ads for an 8-figure e-commerce brand, plus skincare, supplements, fashion, car rental, pets, real estate and kids' content. Hover to preview. Click any ad to see the hook, the idea behind it and how it was made.</p>
       </header>
@@ -218,7 +232,7 @@
   <section class="section skills" id="skills" aria-labelledby="skills-h">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 06 / 11 · What I can make for you</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 07 / 12 · What I can make for you</span></p>
         <h2 id="skills-h" class="display">Pick the ad <em>your brand needs.</em></h2>
         <p class="sec-sub">Open one to see what you'd get, with real examples from my work.</p>
       </header>
@@ -236,7 +250,7 @@
         <figcaption class="portrait-tags"><span>Nueva Ecija, PH</span><span>English · Danish · Taglish ads</span><span>Building UI since 2021</span></figcaption>
       </figure>
       <div class="about-copy">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 07 / 11 · Who's behind it</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 08 / 12 · Who's behind it</span></p>
         <h2 id="about-h" class="display">Hi, I'm <em>Angelyn.</em></h2>
         <div class="about-story" id="about-story"></div>
         <dl class="about-facts">
@@ -251,7 +265,7 @@
   <section class="section experience" id="experience" aria-labelledby="exp-h">
     <div class="wrap"><div class="exp-paper"><p class="insert-tab" aria-hidden="true"><span>Insert</span><span>Experience &amp; credentials</span><span>Please keep</span></p><div class="exp-grid">
       <header class="sec-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 08 / 11 · Experience</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 09 / 12 · Experience</span></p>
         <h2 id="exp-h" class="display">Built on <em>real experience.</em></h2>
         <div class="certs"><p class="label">Certifications</p><ul id="certs"></ul></div>
       </header>
@@ -263,7 +277,7 @@
   <section class="section process" id="process" aria-labelledby="process-h">
     <div class="wrap process-grid">
       <div class="process-sticky">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 09 / 11 · Working together</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 10 / 12 · Working together</span></p>
         <h2 id="process-h" class="display">From your brief<br>to <em>a finished ad.</em></h2>
         <div class="process-big" aria-hidden="true"><span id="process-num">01</span><i id="process-line"></i></div>
       </div>
@@ -275,7 +289,7 @@
   <section class="section toolkit" id="toolkit" aria-labelledby="tk-h">
     <div class="wrap">
       <header class="sec-head">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 10 / 11 · Behind the scenes</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 11 / 12 · Behind the scenes</span></p>
         <h2 id="tk-h" class="display">Ten tools.<br><em>One pipeline.</em></h2>
         <p class="sec-sub">Each tool has one job. Open the pipeline to see what goes in and what comes out at every stage.</p>
       </header>
@@ -297,7 +311,7 @@
   <section class="section storyboard" id="storyboard" aria-labelledby="sb-h">
     <div class="wrap sb-grid">
       <div class="sb-intro">
-        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 11 / 11 · Try me before you hire me</span></p>
+        <p class="kicker"><span class="rec" aria-hidden="true"></span><span>Panel 12 / 12 · Try me before you hire me</span></p>
         <h2 id="sb-h" class="display">See your ad<br><em>before you commit.</em></h2>
         <p class="sb-pitch">Tell me about your product and get 3 hook options and a scene-by-scene storyboard in about 2 minutes, free. Pick the hook you like best and send it to me. I'll reply with a refined concept for your brand.</p>
         <ol class="sb-steps">
@@ -448,8 +462,8 @@
   </div>
 </dialog>
 
-<script defer src="data.js?v=14"></script>
-<script defer src="site.js?v=15"></script>
+<script defer src="data.js?v=15"></script>
+<script defer src="site.js?v=16"></script>
 <script defer src="playbooks.js?v=1"></script>
 <script defer src="storyboard.js?v=1"></script>
 <!--PAGE-END-->

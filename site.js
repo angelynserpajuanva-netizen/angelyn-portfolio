@@ -68,7 +68,7 @@
   $("#ht-rolllead").textContent = H.rollLead || "";
   if (H.kicker) $("#hero-kicker").textContent = H.kicker;
   $("#hero-intro").textContent = H.intro || P.intro || "";
-  $("#proof").innerHTML = ['<li><b>' + projects.reduce(function (n, p) { return n + Math.max(1, (p.variants || []).length); }, 0) + '</b> ads made</li>'].concat((H.proof || []).map(function (t) { return "<li>" + esc(t) + "</li>"; })).join("");
+  $("#proof").innerHTML = ['<li><b>' + projects.reduce(function (n, p) { return n + Math.max(1, (p.variants || []).length); }, 0) + '</b> ads made</li>'].concat((H.proof || []).map(function (t) { return "<li>" + (t && t.b ? "<b>" + esc(t.b) + "</b> " + esc(t.t) : esc(t)) + "</li>"; })).join("");
   var words = H.words && H.words.length ? H.words : ["stop."];
   var wordEl = $("#ht-word"), roll = wordEl.parentNode, wi = 0;
   wordEl.textContent = words[0];
@@ -380,6 +380,39 @@
   })();
 
 
+  /* ================= RESULTS ================= */
+  (function () {
+    var R = D.results, grid = $("#res-grid"), sec = $("#results");
+    if (!R || !grid || !has(R.stats)) { if (sec) sec.hidden = true; return; }
+    $("#res-lead").textContent = R.lead || "";
+    $("#res-source").textContent = R.source || "";
+    var fmt = function (v, d) { return (+v).toFixed(d || 0); };
+    grid.innerHTML = R.stats.map(function (st) {
+      var p = byId(st.project);
+      return '<article class="res-card' + (st.big ? " big" : "") + '">' +
+        (st.big && p ? '<div class="res-bg" aria-hidden="true" style="background-image:url(\'' + esc(p.thumbnail) + '\')"></div>' : "") +
+        '<p class="res-label">' + esc(st.label) + "</p>" +
+        '<p class="res-num"><span class="res-v" data-v="' + esc(st.value) + '" data-d="' + (st.decimals || 0) + '">' + fmt(st.value, st.decimals) + "</span><span class=\"res-u\">" + esc(st.unit || "") + "</span></p>" +
+        '<p class="res-note">' + esc(st.note || "") + "</p>" +
+        (p ? '<button type="button" class="res-ad" data-open-project="' + esc(p.id) + '"><img src="' + esc(p.thumbnail) + '" alt="" loading="lazy"><span><b>Watch the ad</b>' + esc(st.ad || p.shortTitle || p.title) + "</span></button>" : "") +
+        "</article>";
+    }).join("");
+    var nums = $$(".res-v", grid);
+    if (reduce || !("IntersectionObserver" in window)) return;
+    nums.forEach(function (n) { n.textContent = fmt(0, +n.getAttribute("data-d")); });
+    var io = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return; io.disconnect();
+      var t0 = null, dur = 1400;
+      (function step(t) {
+        if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        nums.forEach(function (n) { n.textContent = fmt(+n.getAttribute("data-v") * e, +n.getAttribute("data-d")); });
+        if (k < 1) requestAnimationFrame(step);
+      })(performance.now());
+    }, { threshold: 0.3 });
+    io.observe(grid);
+  })();
+
+
   /* ================= FEATURED FILMS (one plays at a time) ================= */
   (function () {
     var box = $("#films-list"), F = (D.films || []).map(function (f) { var p = byId(f.id); return p ? { p: p, why: f.why } : null; }).filter(Boolean);
@@ -397,6 +430,7 @@
             '<h3 class="film-title">' + esc(p.shortTitle || p.title) + "</h3>" +
             '<p class="film-hook">“' + esc(p.cardHook || p.hook || "") + "”</p>" +
             '<p class="film-why">' + esc(f.why) + "</p>" +
+            (has(p.results) ? '<ul class="res-chips" aria-label="Meta Ads results">' + p.results.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" : "") +
             '<div class="film-hud" aria-hidden="true"><span class="film-eq"><i></i><i></i><i></i><i></i></span><span class="film-state">Paused</span><span class="film-tc">0:00</span><span class="film-track"><i></i></span><span class="film-len">' + esc(p.duration || "") + "</span></div>" +
             '<button type="button" class="btn btn-line" data-open-project="' + esc(p.id) + '"><span>How it was made</span></button></div>' +
         "</div></article>";
@@ -524,7 +558,7 @@
     btn.classList.toggle("is-less", showAll);
     bindPreviews(grid);
     var cnt = $("#work-count");
-    if (cnt) cnt.textContent = "Panel 05 / 11 · The proof · " + list.length + (list.length === 1 ? " ad" : " ads") + (activeCat === "All" ? "" : " · " + activeCat);
+    if (cnt) cnt.textContent = "Panel 06 / 12 · The proof · " + list.length + (list.length === 1 ? " ad" : " ads") + (activeCat === "All" ? "" : " · " + activeCat);
   }
   filters.addEventListener("click", function (e) {
     var b = e.target.closest(".chip"); if (!b) return;
@@ -574,7 +608,7 @@
 
   /* ================= PROJECT DIALOG ================= */
   var modal = $("#modal"), lastFocus = null;
-  var labels = { audience: "Audience", objective: "Objective", concept: "Creative concept", hook: "Hook", production: "Production", tools: "AI tools used", editing: "Editing, captions & sound", deliverables: "Deliverables" };
+  var labels = { results: "Results (Meta Ads, best variation)", audience: "Audience", objective: "Objective", concept: "Creative concept", hook: "Hook", production: "Production", tools: "AI tools used", editing: "Editing, captions & sound", deliverables: "Deliverables" };
   function openProject(id, trigger) {
     var p = byId(id); if (!p) return;
     lastFocus = trigger || document.activeElement;
