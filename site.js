@@ -380,63 +380,103 @@
   })();
 
 
-  /* ================= RESULTS ================= */
+  /* ================= RESULTS DASHBOARD ================= */
   (function () {
-    var R = D.results, grid = $("#res-grid"), sec = $("#results");
-    if (!R || !grid || !has(R.stats)) { if (sec) sec.hidden = true; return; }
+    var R = D.results, box = $("#dash"), sec = $("#results");
+    if (!R || !box || !has(R.kpis)) { if (sec) sec.hidden = true; return; }
     $("#res-lead").textContent = R.lead || "";
     $("#res-source").textContent = R.source || "";
     var fmt = function (v, d) { return (+v).toFixed(d || 0); };
-    function viz(st) {
-      var v = +st.value;
-      if (st.viz === "bars") {
-        var max = Math.max(v, 1), w = function (x) { return (x / max * 100).toFixed(2) + "%"; };
-        return '<div class="rv-bars" role="img" aria-label="$1 spent, $' + fmt(v, 2) + ' back">' +
-          '<div class="rv-row"><span class="rv-k">Spent</span><span class="rv-track"><i class="rv-fill spend" style="--w:' + w(1) + '"></i></span><span class="rv-n">$1</span></div>' +
-          '<div class="rv-row"><span class="rv-k">Back</span><span class="rv-track"><i class="rv-fill ret" style="--w:' + w(v) + '"></i></span><span class="rv-n">$' + fmt(v, 2) + "</span></div></div>";
+    var num = function (v, d, u) { return '<span class="dv" data-v="' + v + '" data-d="' + (d || 0) + '">' + fmt(v, d) + '</span><span class="du">' + esc(u || "") + "</span>"; };
+
+    var kpis = R.kpis.map(function (k, i) {
+      var spark = "";
+      if (has(k.spark)) {
+        var mx = Math.max.apply(null, k.spark) || 1;
+        spark = '<div class="d-spark" role="img" aria-label="' + esc(k.sparkNote || "") + '"><span class="d-bars">' + k.spark.map(function (v, j) {
+          return '<i class="' + (v === mx ? "win" : "") + '" style="--h:' + Math.max(4, v / mx * 100).toFixed(1) + '%;--j:' + j + '"><b>H' + (j + 1) + "</b></i>";
+        }).join("") + '</span><span class="d-cap">' + esc(k.sparkNote || "") + "</span></div>";
       }
-      if (st.viz === "dots") {
-        var n = Math.round(100 / v), dots = "";
-        for (var i = 0; i < n; i++) dots += '<i' + (i === n - 1 ? ' class="hit"' : "") + ' style="--i:' + i + '"></i>';
-        return '<div class="rv-dots" role="img" aria-label="About 1 in ' + n + ' viewers clicked"><span class="rv-grid">' + dots + '</span><span class="rv-cap">≈ 1 in ' + n + " viewers clicked</span></div>";
-      }
-      if (st.viz === "ring") {
-        var C = 2 * Math.PI * 42;
-        return '<div class="rv-ring" role="img" aria-label="' + fmt(v, 1) + '% watched past 3 seconds"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="bg" cx="50" cy="50" r="42"/><circle class="fg" cx="50" cy="50" r="42" style="--c:' + C.toFixed(1) + ";--o:" + (C * (1 - v / 100)).toFixed(1) + '"/></svg><span class="rv-cap">Past 3 sec</span></div>';
-      }
-      return "";
-    }
-    grid.innerHTML = R.stats.map(function (st, i) {
-      var p = st.project && byId(st.project);
-      return '<article class="res-card' + (st.big ? " big" : "") + (st.viz ? " v-" + st.viz : "") + '" style="--d:' + (i * 120) + 'ms">' +
-        (st.big ? '<span class="res-glow" aria-hidden="true"></span>' : "") +
-        '<div class="res-top"><p class="res-label">' + esc(st.label) + "</p>" + (st.badge ? '<span class="res-badge"><span class="rec" aria-hidden="true"></span>' + esc(st.badge) + "</span>" : "") + "</div>" +
-        '<div class="res-body"><div class="res-main"><p class="res-num"><span class="res-v" data-v="' + esc(st.value) + '" data-d="' + (st.decimals || 0) + '">' + fmt(st.value, st.decimals) + '</span><span class="res-u">' + esc(st.unit || "") + "</span></p>" +
-        '<p class="res-note">' + esc(st.note || "") + "</p></div>" + viz(st) + "</div>" +
-        (p ? '<button type="button" class="res-ad" data-open-project="' + esc(p.id) + '"><img src="' + esc(p.thumbnail) + '" alt="" loading="lazy"><span><b>Watch the ad</b>' + esc(st.ad || p.shortTitle || p.title) + "</span></button>" : (st.ad ? '<p class="res-src"><span>' + esc(st.ad) + "</span></p>" : "")) +
-        "</article>";
+      var v = +k.value, mini = "";
+      if (k.viz === "dots") { var n = Math.round(100 / v), ds = ""; for (var q = 0; q < n; q++) ds += "<i" + (q === n - 1 ? ' class="hit"' : "") + ' style="--q:' + q + '"></i>'; mini = '<div class="d-mini d-dots15" aria-hidden="true">' + ds + "</div>"; }
+      if (k.viz === "meter") mini = '<div class="d-mini d-meter" aria-hidden="true"><span><i style="--w:' + v + '%"></i></span><small><b>0</b><b>50%</b><b>100</b></small></div>';
+      if (k.viz === "pair") mini = '<div class="d-mini d-pair" aria-hidden="true"><span><i style="--w:' + (100 / v).toFixed(1) + '%"></i><b>$1</b></span><span class="r"><i style="--w:100%"></i><b>$' + fmt(v, 2) + "</b></span></div>";
+      return '<article class="d-kpi' + (k.big ? " big" : "") + '" style="--d:' + (i * 110) + 'ms">' +
+        '<header><span class="d-lbl">' + esc(k.label) + "</span>" + (k.big ? '<span class="d-badge">▲ Top performer</span>' : "") + "</header>" +
+        '<p class="d-num">' + num(k.value, k.decimals, k.unit) + "</p>" +
+        '<p class="d-note">' + esc(k.note) + "</p>" + spark + mini +
+        '<p class="d-ad">' + esc(k.ad) + "</p></article>";
     }).join("");
-    var nums = $$(".res-v", grid);
-    function play() {
-      grid.classList.add("in");
-      if (reduce) return;
-      var t0 = null, dur = 1600;
-      setTimeout(function () {
-        (function step(t) {
-          if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
-          nums.forEach(function (n) { n.textContent = fmt(+n.getAttribute("data-v") * e, +n.getAttribute("data-d")); });
-          if (k < 1) requestAnimationFrame(step); else grid.classList.add("done");
-        })(performance.now());
-      }, 250);
+
+    var B = R.boards || [];
+    var tabs = '<div class="d-tabs" role="tablist" aria-label="Rank hooks by">' + B.map(function (b, i) {
+      return '<button type="button" role="tab" class="d-tab" aria-selected="' + (i === 0) + '" data-b="' + i + '">' + esc(b.name) + "</button>";
+    }).join("") + '<span class="d-tab-ink" aria-hidden="true"></span></div>';
+
+    var ticker = (R.ticker || []).map(function (t) { return "<span>" + esc(t) + '</span><i aria-hidden="true">✦</i>'; }).join("");
+
+    box.innerHTML =
+      '<div class="d-win">' +
+        '<div class="d-bar"><span class="d-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="d-title">' + esc(R.window || "") + '</span><span class="d-live"><span class="rec" aria-hidden="true"></span>Real data</span></div>' +
+        '<span class="d-scan" aria-hidden="true"></span>' +
+        '<div class="d-body">' +
+          '<div class="d-kpis">' + kpis + "</div>" +
+          '<section class="d-panel d-board" style="--d:450ms" aria-label="Top hooks"><header><span class="d-lbl">Top hooks, ranked by</span>' + tabs + '</header><ol class="d-rows" id="d-rows" role="tabpanel"></ol></section>' +
+          '<section class="d-panel d-money" style="--d:560ms" aria-label="Return on ad spend"><header><span class="d-lbl">Where $1 went</span></header>' +
+            '<div class="d-coins" role="img" aria-label="$1 spent, $10.97 back">' +
+              '<div class="d-col spend"><span class="d-stack" style="--h:9.1%"></span><b>$1</b><small>Spent</small></div>' +
+              '<div class="d-col ret"><span class="d-stack" style="--h:100%"></span><b>$10.97</b><small>Back</small></div>' +
+            "</div>" +
+            '<p class="d-note">Best hook, Black Friday urgency ad.</p></section>' +
+        "</div>" +
+        '<div class="d-ticker" aria-hidden="true"><div class="d-track"><div>' + ticker + "</div><div>" + ticker + "</div></div></div>" +
+      "</div>";
+
+    var rows = $("#d-rows", box), cur = 0, armed = false;
+    function renderBoard(i, animate) {
+      var b = B[i]; if (!b) return; cur = i;
+      rows.innerHTML = b.rows.map(function (r, k) {
+        return '<li style="--k:' + k + '"><span class="d-rank">' + pad(k + 1) + '</span><span class="d-who"><b>' + esc(r.ad) + "</b><small>" + esc(r.hook) + '</small></span><span class="d-track2"><i style="--w:' + Math.min(100, r.v / b.max * 100).toFixed(1) + '%"></i></span><span class="d-val">' + fmt(r.v, b.decimals) + esc(b.unit) + "</span></li>";
+      }).join("");
+      rows.classList.remove("go");
+      if (armed || reduce) { if (animate && !reduce) void rows.offsetWidth; rows.classList.add("go"); }
+      $$(".d-tab", box).forEach(function (t, j) { t.setAttribute("aria-selected", String(j === i)); t.tabIndex = j === i ? 0 : -1; });
+      var act = $$(".d-tab", box)[i], ink = $(".d-tab-ink", box);
+      if (act && ink) { ink.style.width = act.offsetWidth + "px"; ink.style.transform = "translateX(" + act.offsetLeft + "px)"; }
     }
-    if (reduce || !("IntersectionObserver" in window)) { grid.classList.add("in", "done"); return; }
-    grid.classList.add("pre");
+    var auto = null; function stopAuto() { if (auto) { clearInterval(auto); auto = null; } }
+    var tabBox = $(".d-tabs", box);
+    tabBox.addEventListener("click", function (e) { var t = e.target.closest(".d-tab"); if (t) { stopAuto(); renderBoard(+t.getAttribute("data-b"), true); } });
+    tabBox.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var n = (cur + (e.key === "ArrowRight" ? 1 : B.length - 1)) % B.length; stopAuto(); renderBoard(n, true); $$(".d-tab", box)[n].focus(); e.preventDefault();
+    });
+    window.addEventListener("resize", function () { clearTimeout(renderBoard._t); renderBoard._t = setTimeout(function () { renderBoard(cur, false); }, 150); });
+
+    var nums = $$(".dv", box);
+    function countUp() {
+      var t0 = null, dur = 1700;
+      (function step(t) {
+        if (t0 === null) t0 = t; var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
+        nums.forEach(function (n) { n.textContent = fmt(+n.getAttribute("data-v") * e, +n.getAttribute("data-d")); });
+        if (k < 1) requestAnimationFrame(step); else box.classList.add("done");
+      })(performance.now());
+    }
+    if (reduce || !("IntersectionObserver" in window)) { armed = true; renderBoard(0, false); box.classList.add("in", "done"); return; }
+    renderBoard(0, false);
+    box.classList.add("pre");
     nums.forEach(function (n) { n.textContent = fmt(0, +n.getAttribute("data-d")); });
-    var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { io.disconnect(); play(); } }, { threshold: 0.2 });
-    io.observe(grid);
-    /* cursor spotlight on fine pointers */
-    if (mm("(hover: hover) and (pointer: fine)")) grid.addEventListener("pointermove", function (e) {
-      var c = e.target.closest && e.target.closest(".res-card"); if (!c) return;
+    var io = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return; io.disconnect();
+      var w = $(".d-win", box); if (w) w.style.setProperty("--scan", (w.offsetHeight + 40) + "px");
+      box.classList.add("in"); setTimeout(countUp, 300);
+      setTimeout(function () { armed = true; renderBoard(cur, true); }, 650);
+      auto = setInterval(function () { renderBoard((cur + 1) % B.length, true); }, 5200);
+    }, { threshold: 0.2 });
+    io.observe(box);
+    $(".d-board", box).addEventListener("pointerenter", stopAuto);
+    if (mm("(hover: hover) and (pointer: fine)")) box.addEventListener("pointermove", function (e) {
+      var c = e.target.closest && e.target.closest(".d-kpi, .d-panel"); if (!c) return;
       var r = c.getBoundingClientRect(); c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
     }, { passive: true });
   })();

@@ -41,18 +41,33 @@ window.PORTFOLIO = {
   /* Results panel: real Meta Ads numbers. Each stat links to the ad that earned it.
      Keep every figure exactly as it appears in the ads dashboard. */
   results: {
-    lead: "An 8-figure e-commerce brand put my AI video ads into its Black Friday / Cyber Monday testing campaign on Meta. These are the best results from that test.",
-    stats: [
-      { value: 10.97, decimals: 2, unit: "×", label: "Return on ad spend", viz: "bars", badge: "Top performer", ad: "Black Friday urgency ad · hook 4",
-        note: "Every $1 spent on this ad brought back $10.97 in sales.", big: true },
-      { value: 6.67, decimals: 2, unit: "%", label: "Click-through rate", viz: "dots", ad: "Holiday gift-list UGC ad · hook 1",
-        note: "Same ad also returned 3.11× ROAS." },
-      { value: 52.1, decimals: 1, unit: "%", label: "Hook rate", viz: "ring", ad: "Holiday gift-list UGC ad · hook 3",
-        note: "More than half of viewers kept watching past the first 3 seconds." },
-      { value: 3.11, decimals: 2, unit: "×", label: "Return on ad spend", viz: "bars", ad: "Holiday gift-list UGC ad · hook 1",
-        note: "An 86-second UGC story that still paid back three times over." }
+    lead: "An 8-figure e-commerce brand ran my AI video ads in its Black Friday / Cyber Monday testing campaign on Meta. These are the top numbers from that test.",
+    window: "BFCM 2026 · Meta Ads · Creative test",
+    kpis: [
+      { value: 10.97, decimals: 2, unit: "×", label: "Best ROAS", note: "$1 in ad spend brought back $10.97", big: true,
+        spark: [0, 0, 0.43, 10.97], sparkNote: "4 hooks tested, 1 clear winner", ad: "Black Friday urgency ad · hook 4" },
+      { value: 6.67, decimals: 2, unit: "%", label: "Best click-through rate", viz: "dots", note: "≈ 1 in 15 viewers clicked", ad: "Holiday gift-list UGC · hook 1" },
+      { value: 52.1, decimals: 1, unit: "%", label: "Best hook rate", viz: "meter", note: "Over half kept watching past 3 sec", ad: "Holiday gift-list UGC · hook 3" },
+      { value: 3.11, decimals: 2, unit: "×", label: "2nd-best ROAS", viz: "pair", note: "An 86-second story that paid back 3×", ad: "Holiday gift-list UGC · hook 1" }
     ],
-    source: "Meta Ads, BFCM testing campaign for an 8-figure e-commerce brand, ads launched 15 and 22 November 2026. Each figure is the best-performing hook variation for that metric."
+    /* Leaderboard tabs: top hooks per metric, real figures only */
+    boards: [
+      { name: "Hook rate", unit: "%", decimals: 1, max: 60, rows: [
+        { ad: "Holiday gift-list UGC", hook: "Hook 3", v: 52.1 },
+        { ad: "Holiday gift-list UGC", hook: "Hook 1", v: 48.1 },
+        { ad: "Holiday gift-list UGC", hook: "Hook 4", v: 36.0 },
+        { ad: "Black Friday urgency", hook: "Hook 1", v: 35.5 } ] },
+      { name: "Click-through", unit: "%", decimals: 2, max: 7.5, rows: [
+        { ad: "Holiday gift-list UGC", hook: "Hook 1", v: 6.67 },
+        { ad: "Holiday gift-list UGC", hook: "Hook 3", v: 5.49 },
+        { ad: "Holiday gift-list UGC", hook: "Hook 4", v: 3.39 },
+        { ad: "Black Friday urgency", hook: "Hook 4", v: 2.78 } ] },
+      { name: "ROAS", unit: "×", decimals: 2, max: 12, rows: [
+        { ad: "Black Friday urgency", hook: "Hook 4", v: 10.97 },
+        { ad: "Holiday gift-list UGC", hook: "Hook 1", v: 3.11 } ] }
+    ],
+    ticker: ["10.97× ROAS", "6.67% CTR", "52.1% hook rate", "3.11× ROAS", "8 hooks tested", "2 winning ads"],
+    source: "Meta Ads, BFCM testing campaign for an 8-figure e-commerce brand, ads launched 15 and 22 November 2026. Every figure is a real result from one hook variation."
   },
 
   /* Chapter 3: one real ad broken down beat by beat (frames are fam-beat-01.webp ... fam-beat-08.webp).
