@@ -390,11 +390,11 @@
     grid.innerHTML = R.stats.map(function (st) {
       var p = byId(st.project);
       return '<article class="res-card' + (st.big ? " big" : "") + '">' +
-        (st.big && p ? '<div class="res-bg" aria-hidden="true" style="background-image:url(\'' + esc(p.thumbnail) + '\')"></div>' : "") +
+        (st.big && (st.bg || p) ? '<div class="res-bg" aria-hidden="true" style="background-image:url(\'' + esc(st.bg || p.thumbnail) + '\')"></div>' : "") +
         '<p class="res-label">' + esc(st.label) + "</p>" +
         '<p class="res-num"><span class="res-v" data-v="' + esc(st.value) + '" data-d="' + (st.decimals || 0) + '">' + fmt(st.value, st.decimals) + "</span><span class=\"res-u\">" + esc(st.unit || "") + "</span></p>" +
         '<p class="res-note">' + esc(st.note || "") + "</p>" +
-        (p ? '<button type="button" class="res-ad" data-open-project="' + esc(p.id) + '"><img src="' + esc(p.thumbnail) + '" alt="" loading="lazy"><span><b>Watch the ad</b>' + esc(st.ad || p.shortTitle || p.title) + "</span></button>" : "") +
+        (p ? '<button type="button" class="res-ad" data-open-project="' + esc(p.id) + '"><img src="' + esc(p.thumbnail) + '" alt="" loading="lazy"><span><b>Watch the ad</b>' + esc(st.ad || p.shortTitle || p.title) + "</span></button>" : (st.ad ? '<p class="res-src"><span>' + esc(st.ad) + "</span></p>" : "")) +
         "</article>";
     }).join("");
     var nums = $$(".res-v", grid);

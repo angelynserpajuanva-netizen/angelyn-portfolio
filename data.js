@@ -41,19 +41,18 @@ window.PORTFOLIO = {
   /* Results panel: real Meta Ads numbers. Each stat links to the ad that earned it.
      Keep every figure exactly as it appears in the ads dashboard. */
   results: {
-    brand: "Stepprs",
-    lead: "Stepprs, an 8-figure e-commerce brand, put my AI video ads into its Black Friday / Cyber Monday testing campaign on Meta. These are the best results from that test.",
+    lead: "An 8-figure e-commerce brand put my AI video ads into its Black Friday / Cyber Monday testing campaign on Meta. These are the best results from that test.",
     stats: [
-      { value: 10.97, decimals: 2, unit: "×", label: "Return on ad spend", project: "stepprs-bf-urgency", ad: "Black Friday, Ends Midnight · hook 4",
+      { value: 10.97, decimals: 2, unit: "×", label: "Return on ad spend", ad: "Black Friday urgency ad · hook 4",
         note: "Every $1 spent on this ad brought back $10.97 in sales.", big: true },
-      { value: 6.67, decimals: 2, unit: "%", label: "Click-through rate", project: "stepprs-xmas-fam", ad: "Xmas Fam List · hook 1",
+      { value: 6.67, decimals: 2, unit: "%", label: "Click-through rate", ad: "Holiday gift-list UGC ad · hook 1",
         note: "Same ad also returned 3.11× ROAS." },
-      { value: 52.1, decimals: 1, unit: "%", label: "Hook rate", project: "stepprs-xmas-fam", ad: "Xmas Fam List · hook 3",
+      { value: 52.1, decimals: 1, unit: "%", label: "Hook rate", ad: "Holiday gift-list UGC ad · hook 3",
         note: "More than half of viewers kept watching past the first 3 seconds." },
-      { value: 3.11, decimals: 2, unit: "×", label: "Return on ad spend", project: "stepprs-xmas-fam", ad: "Xmas Fam List · hook 1",
+      { value: 3.11, decimals: 2, unit: "×", label: "Return on ad spend", ad: "Holiday gift-list UGC ad · hook 1",
         note: "An 86-second UGC story that still paid back three times over." }
     ],
-    source: "Meta Ads, Stepprs BFCM testing campaign, ads launched 15 and 22 November 2026. Each figure is the best-performing hook variation for that metric."
+    source: "Meta Ads, BFCM testing campaign for an 8-figure e-commerce brand, ads launched 15 and 22 November 2026. Each figure is the best-performing hook variation for that metric."
   },
 
   /* Chapter 3: one real ad broken down beat by beat (frames are fam-beat-01.webp ... fam-beat-08.webp).
@@ -396,7 +395,6 @@ window.PORTFOLIO = {
       "tools": ["Google Flow", "Whisper (transcript checks)", "Claude Code", "FFmpeg"],
       "editing": "Animated checklist with ticks, word-by-word captions, a five-pairs reveal, a 90-day guarantee badge and a warm grade on the creator footage.",
       "deliverables": "86-second vertical (9:16) ad, part of a 4-hook set.",
-      "results": ["52.1% hook rate", "6.67% CTR", "3.11× ROAS"],
       "cardHook": "What I'm getting my whole fam for Xmas",
       "duration": "1:26"
     },
@@ -420,7 +418,6 @@ window.PORTFOLIO = {
       "tools": ["Google Flow", "Claude Code", "FFmpeg"],
       "editing": "Persistent offer badge, word-by-word captions, feature callouts and a pricing card with an Add to Cart button.",
       "deliverables": "49-second vertical (9:16) ad.",
-      "results": ["10.97× ROAS", "35.5% hook rate", "2.78% CTR"],
       "cardHook": "UP TO 75% OFF! ENDS MIDNIGHT",
       "duration": "0:49"
     },
