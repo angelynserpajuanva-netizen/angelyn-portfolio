@@ -563,7 +563,11 @@ window.PORTFOLIO = {
       "concept": "An engagement-bait photo quiz. A countdown over a side-by-side of two photos, then the presenter talks straight to camera: “I look BETTER right now than I did at 40. But 12 weeks ago, I didn’t.”",
       "hook": "“One of these photos is me at 40. The other was taken last week. I’m 60 now. Can you guess which is which?” over a 5-4-3-2-1 countdown",
       "production": "One consistent AI avatar across every scene: the photo comparison, a selfie-style talking head, a sit-down confession on the sofa, and moody flashback shots (the bathroom mirror, close-ups of forehead wrinkles, mouth lines and sun spots, and a low moment after her divorce).",
-      "tools": [],
+      "tools": [
+        "Higgsfield",
+        "Google Flow",
+        "Claude"
+      ],
       "editing": "Word-by-word captions with key words in caps (BEFORE, BETTER), a countdown number overlay, and a shift from warm, bright present-day scenes to a cold, desaturated grade for the “12 weeks ago” story.",
       "deliverables": "30-second vertical (9:16) sample ad for TikTok, Reels and Shorts.",
       "cardHook": "One of these photos is me at 40. I’m 60 now.",
@@ -594,6 +598,36 @@ window.PORTFOLIO = {
       "deliverables": "35-second vertical (9:16) trial ad.",
       "cardHook": "Look at her face. Is she sunburnt?",
       "duration": "0:35"
+    },
+    {
+      "id": "facelove-everlove-mascara",
+      "brand": "Facelove",
+      "title": "Facelove: Everlove Lash Fusing Mascara (Holiday Story Ad)",
+      "shortTitle": "Facelove: Everlove Mascara",
+      "category": "UGC-Style Ads",
+      "aspect": "9:16",
+      "featured": false,
+      "video": {
+        "type": "file",
+        "src": "facelove-everlove-mascara.mp4"
+      },
+      "thumbnail": "facelove-everlove-mascara.webp",
+      "preview": "facelove-everlove-mascara-p.mp4",
+      "summary": "A 45-second holiday mini-drama for Everlove lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.",
+      "audience": "Women 50 and over whose lashes have thinned with age",
+      "objective": "Pull viewers into a relatable neighborhood story, then make the product the turning point with a visible before-and-after on screen.",
+      "concept": "A short Christmas-season story told like a TV drama: a stunned husband, a jealous wife, a cookie-plate visit to the neighbor, and a one-eye mascara test that settles it.",
+      "hook": "“Look at those eyes. The most beautiful eyes I’ve ever seen.” A husband stops dead on a snowy street while his wife watches, and the dog runs off with the leash.",
+      "production": "Consistent AI characters (husband, wife and neighbor) across a snowy street, a dinner-table argument, a mirror scene, the neighbor’s porch and a living-room reveal, with macro close-ups of the mascara wand going on.",
+      "tools": [
+        "Higgsfield",
+        "Google Flow",
+        "Claude"
+      ],
+      "editing": "Dialogue-led cut with clean captions, a one-eye-done split moment for the before-and-after, and a branded end card: no sleeve, serum inside, comes off with warm water, up to 60% off and a 60-day guarantee.",
+      "deliverables": "45-second vertical (9:16) ad for TikTok, Reels and Shorts.",
+      "cardHook": "The most beautiful eyes I’ve ever seen.",
+      "duration": "0:45"
     },
     {
       "id": "clay-cartoon",

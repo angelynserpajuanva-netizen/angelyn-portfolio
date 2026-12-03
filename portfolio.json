@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://angelyn-portfolio.vercel.app/data.js",
-  "generatedAt": "2026-12-02T03:18:22.571Z",
+  "generatedAt": "2026-12-03T03:36:59.368Z",
   "creator": {
     "name": "Angelyn Serpa Juan",
     "title": "AI Video Creator & Graphic Designer",
@@ -119,7 +119,7 @@
       ]
     }
   ],
-  "projectCount": 29,
+  "projectCount": 30,
   "projects": [
     {
       "id": "stepprs-321-reveal",
@@ -581,7 +581,11 @@
       "hook": "“One of these photos is me at 40. The other was taken last week. I’m 60 now. Can you guess which is which?” over a 5-4-3-2-1 countdown",
       "audience": "Women 50 and over who are worried about wrinkles, fine lines and dark spots",
       "objective": "Stop the scroll with an interactive guessing game, drive comments, and keep viewers watching until the reveal.",
-      "aiGenerationTools": [],
+      "aiGenerationTools": [
+        "Higgsfield",
+        "Google Flow",
+        "Claude"
+      ],
       "production": "One consistent AI avatar across every scene: the photo comparison, a selfie-style talking head, a sit-down confession on the sofa, and moody flashback shots (the bathroom mirror, close-ups of forehead wrinkles, mouth lines and sun spots, and a low moment after her divorce).",
       "editing": "Word-by-word captions with key words in caps (BEFORE, BETTER), a countdown number overlay, and a shift from warm, bright present-day scenes to a cold, desaturated grade for the “12 weeks ago” story.",
       "claudeCodeWorkflow": null,
@@ -612,6 +616,32 @@
       "duration": "0:35",
       "videoUrl": "https://angelyn-portfolio.vercel.app/revela-rosacea-elevator.mp4",
       "thumbnailUrl": "https://angelyn-portfolio.vercel.app/revela-rosacea-elevator.webp",
+      "variants": [],
+      "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
+    },
+    {
+      "id": "facelove-everlove-mascara",
+      "title": "Facelove: Everlove Lash Fusing Mascara (Holiday Story Ad)",
+      "brand": "Facelove",
+      "creativeStyle": "UGC-Style Ads",
+      "concept": "A short Christmas-season story told like a TV drama: a stunned husband, a jealous wife, a cookie-plate visit to the neighbor, and a one-eye mascara test that settles it.",
+      "description": "A 45-second holiday mini-drama for Everlove lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.",
+      "hook": "“Look at those eyes. The most beautiful eyes I’ve ever seen.” A husband stops dead on a snowy street while his wife watches, and the dog runs off with the leash.",
+      "audience": "Women 50 and over whose lashes have thinned with age",
+      "objective": "Pull viewers into a relatable neighborhood story, then make the product the turning point with a visible before-and-after on screen.",
+      "aiGenerationTools": [
+        "Higgsfield",
+        "Google Flow",
+        "Claude"
+      ],
+      "production": "Consistent AI characters (husband, wife and neighbor) across a snowy street, a dinner-table argument, a mirror scene, the neighbor’s porch and a living-room reveal, with macro close-ups of the mascara wand going on.",
+      "editing": "Dialogue-led cut with clean captions, a one-eye-done split moment for the before-and-after, and a branded end card: no sleeve, serum inside, comes off with warm water, up to 60% off and a 60-day guarantee.",
+      "claudeCodeWorkflow": null,
+      "deliverables": "45-second vertical (9:16) ad for TikTok, Reels and Shorts.",
+      "aspectRatio": "9:16",
+      "duration": "0:45",
+      "videoUrl": "https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.mp4",
+      "thumbnailUrl": "https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.webp",
       "variants": [],
       "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
     },
