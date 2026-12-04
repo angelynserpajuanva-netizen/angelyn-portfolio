@@ -770,12 +770,12 @@
             return '<div class="tk-tool" style="--k:' + k + '"><span class="tk-glyph">' + esc(mono(n)) + "</span><span><b>" + esc(n) + "</b><em>" + esc(t.use || "") + "</em></span></div>";
           }).join("") + "</div>" +
           '<div class="tk-wire" aria-hidden="true"><i></i></div>' +
-          '<div class="tk-col tk-out"><p class="tk-lbl">Out</p>' + st.output.map(function (o, k) { return '<p class="tk-chip out" style="--k:' + k + '">✓ ' + esc(o) + "</p>"; }).join("") + "</div>" +
+          '<div class="tk-col tk-out"><p class="tk-lbl">Out</p>' + st.output.map(function (o, k) { return '<p class="tk-chip out" style="--k:' + k + '"><svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M40 144l56 56L224 72"/></svg>' + esc(o) + "</p>"; }).join("") + "</div>" +
         "</div>" +
         '<p class="tk-does">' + esc(st.does) + "</p>";
       tk.classList.remove("tk-run"); void tk.offsetWidth; tk.classList.add("tk-run");
       var status = $("#tk-status"); status.textContent = "rendering…"; clearTimeout(show._s);
-      show._s = setTimeout(function () { status.textContent = "done ✓"; }, reduce ? 0 : 1500);
+      show._s = setTimeout(function () { status.innerHTML = 'done <svg class="ico" viewBox="0 0 256 256" aria-hidden="true"><path d="M40 144l56 56L224 72"/></svg>'; }, reduce ? 0 : 1500);
       if (fromUser) { auto = false; tk.classList.add("manual"); }
       schedule();
     }
