@@ -1176,7 +1176,7 @@ window.PORTFOLIO = {
     }
   ],
 
-  certifications: ["AI Fundamentals — 2025", "Artificial Intelligence Fundamentals — 2026"],
+  certifications: ["AI Fundamentals (2025)", "Artificial Intelligence Fundamentals (2026)"],
 
   /* ---------- About ---------- */
   about: [

@@ -760,7 +760,7 @@
       var st = stages[i];
       $$(".tk-stage", list).forEach(function (b, k) { b.classList.toggle("on", k === i); b.classList.toggle("done", k < i); b.setAttribute("aria-selected", String(k === i)); });
       $$("#tk-all li").forEach(function (li) { li.classList.toggle("on", st.tools.indexOf(li.getAttribute("data-tool")) > -1); });
-      $("#tk-file").textContent = "pipeline / " + pad(i + 1) + " — " + st.stage.toLowerCase();
+      $("#tk-file").textContent = "pipeline / " + pad(i + 1) + " · " + st.stage.toLowerCase();
       body.innerHTML =
         '<div class="tk-flow">' +
           '<div class="tk-col tk-in"><p class="tk-lbl">In</p><p class="tk-chip">' + esc(st.input) + "</p></div>" +
