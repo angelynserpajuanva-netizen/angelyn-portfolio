@@ -111,6 +111,11 @@ window.PORTFOLIO = {
     { name: "Never Again", project: "stepprs-neveragain", note: "Same structure, four different jobs, four different complaints." }
   ],
 
+  /* Hero reel: the ads that play in the top section, split into three moving columns */
+  heroReel: ["stepprs-321-reveal", "facelove-photo-quiz", "klyr-man-interview", "dgraca-brut", "sunster-mascot",
+    "swarva-persimmon", "stepprs-doctor-tierlist", "revela-rosacea-elevator", "creatine-explainer", "bag-ugc",
+    "stepprs-xmas-fam", "sunster-grey-to-golden", "facelove-everlove-mascara", "clay-cartoon", "nineone-ofw"],
+
   /* Featured films: shown large, one at a time, right after the hook wall */
   films: [
     { id: "dgraca-brut", why: "Real bottle, foil and label footage cut together with AI scenes into one candlelit world, so the product looks exactly as it does on the shelf." },
