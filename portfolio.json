@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://angelyn-portfolio.vercel.app/data.js",
-  "generatedAt": "2026-12-07T03:14:06.362Z",
+  "generatedAt": "2026-12-13T11:00:01.310Z",
   "creator": {
     "name": "Angelyn Serpa Juan",
     "title": "AI Video Creator & Graphic Designer",
@@ -119,7 +119,7 @@
       ]
     }
   ],
-  "projectCount": 30,
+  "projectCount": 32,
   "projects": [
     {
       "id": "stepprs-321-reveal",
@@ -462,6 +462,50 @@
       "duration": "0:49",
       "videoUrl": "https://angelyn-portfolio.vercel.app/stepprs-bf-urgency.mp4",
       "thumbnailUrl": "https://angelyn-portfolio.vercel.app/stepprs-bf-urgency.webp",
+      "variants": [],
+      "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
+    },
+    {
+      "id": "klyr-man-interview",
+      "title": "Klyr Skin Corrector Pro: The Bar Interview (Full VSL)",
+      "brand": "Klyr",
+      "creativeStyle": "UGC-Style Ads",
+      "concept": "Man-on-the-street interview format: the viewer is the host's curiosity. The bar sets up the payoff, the morning-after visit gives the reveal, and the demo happens on camera.",
+      "description": "A 3-minute street-interview VSL for Klyr's men's skin corrector. A host with a mic finds the man at the bar who's had drinks sent to his table all night, follows him home the next morning, and gets him to show his secret: a tinted corrector that hides dark spots and under-eye bags with no shine, no chalkiness and no makeup look.",
+      "hook": "This man has had four different… send drinks to his table in thirty minutes. Let's go find out why.",
+      "audience": "Men who want to look sharper without wearing makeup",
+      "objective": "Sell Klyr Skin Corrector Pro by turning a curious interview into a live demo, then closing on the Christmas sale, shade matching and a 30-day guarantee.",
+      "aiGenerationTools": [],
+      "production": "The same two AI characters, host and interviewee, kept consistent across a night bar scene, an apartment hallway, a bathroom demo and extreme skin close-ups, with the real Klyr bottle and site pages cut in.",
+      "editing": "Word-by-word captions with key words highlighted in yellow, close-up skin inserts for proof, product and offer screens for the close.",
+      "claudeCodeWorkflow": null,
+      "deliverables": "1 vertical (9:16) VSL, 3:21.",
+      "aspectRatio": "9:16",
+      "duration": "3:21",
+      "videoUrl": "https://angelyn-portfolio.vercel.app/klyr-man-interview.mp4",
+      "thumbnailUrl": "https://angelyn-portfolio.vercel.app/klyr-man-interview.webp",
+      "variants": [],
+      "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
+    },
+    {
+      "id": "swarva-persimmon",
+      "title": "Swarva Persimmon: Why It's Harder to Stay Clean After 60",
+      "brand": "Swarva",
+      "creativeStyle": "AI Animation & Characters",
+      "concept": "Warm, Pixar-style 3D characters take the sting out of an awkward topic, then the camera dives into the skin to show the 2-nonenal molecule.",
+      "description": "A 36-second 3D-animated opener for Swarva Persimmon. It names a problem families notice but rarely say out loud, the 'old person smell', then explains the science behind it: after 60 the skin produces 2-nonenal, and everyday washing stops being enough.",
+      "hook": "Why it's harder to stay clean after 60.",
+      "audience": "People over 60 and the adult children who care for them",
+      "objective": "Make a sensitive problem easy to talk about and set up the product as the fix.",
+      "aiGenerationTools": [],
+      "production": "Consistent 3D-animated characters across a home, a family visit and a nursing home, then a macro skin shot and a 3D molecule for the science beat.",
+      "editing": "Word-by-word captions with key words in orange, a pinned headline card for the hook.",
+      "claudeCodeWorkflow": null,
+      "deliverables": "1 vertical (9:16) ad, 0:36.",
+      "aspectRatio": "9:16",
+      "duration": "0:36",
+      "videoUrl": "https://angelyn-portfolio.vercel.app/swarva-persimmon.mp4",
+      "thumbnailUrl": "https://angelyn-portfolio.vercel.app/swarva-persimmon.webp",
       "variants": [],
       "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
     },

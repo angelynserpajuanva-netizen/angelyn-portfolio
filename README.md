@@ -3,16 +3,16 @@
 A static portfolio site written in plain HTML, CSS and JavaScript. There is no build step and nothing to install, so it can be hosted for free.
 
 ```
-index.html          page structure
-styles.css          all styling
-data.js             ALL content: projects, videos, services, career, tools, contact
-app.js              gallery, filters, video window, showreel, timeline, About effects
-storyboard.js       "Get a Free Storyboard" form: instant draft + email
-cinema.js           menu highlight, film grain, letterbox opening
+index.html          page structure (5 sections: work, results, how I work, about, contact)
+main.css            all page styling
+main.js             builds every section from data.js: hero reel, work grid, video player, results
+data.js             ALL content: projects, videos, results, services, career, tools, contact
+storyboard.js       "Get a free storyboard" form: instant draft + email (with playbooks.js, storyboard.css)
 angelyn.webp        your photo
-showreel.mp4/.jpg   hero showreel and its cover
-*.mp4 / *.jpg       one video and one cover image per project
+*.mp4 / *.webp      one full video, one 8-second preview (-p.mp4) and one cover per project
 ```
+
+The ads in the top section are listed in `heroReel` in data.js. Change that list to change which ads play there.
 
 To change any text or video, edit **data.js** only.
 
