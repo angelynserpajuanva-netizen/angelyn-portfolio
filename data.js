@@ -73,8 +73,8 @@ window.PORTFOLIO = {
   /* Chapter 3: one real ad broken down beat by beat (frames are fam-beat-01.webp ... fam-beat-08.webp).
      brand / promise fill the intro line under the heading. */
   anatomy: {
-    project: "stepprs-xmas-fam",
-    brand: "Stepprs",
+    project: "insoles-xmas-fam",
+    brand: "",
     promise: "from “insoles? for Christmas?” to a five-pair order",
     beats: [
       { t: "0:00", name: "The hook", img: "fam-beat-01.webp",
@@ -106,36 +106,36 @@ window.PORTFOLIO = {
 
   /* Chapter 2: hook testing. Each set plays the first 6 s of its 4 variations (files named <variant>-hook.mp4). */
   hookLab: [
-    { name: "BFCM Gift for Him", project: "stepprs-solebrace", note: "Same kitchen, same body, same offer. Only the opening line changes." },
-    { name: "3, 2, 1 Reveal", project: "stepprs-321-reveal", note: "Same countdown reveal, four different customers and their pain." },
-    { name: "Never Again", project: "stepprs-neveragain", note: "Same structure, four different jobs, four different complaints." }
+    { name: "BFCM Gift for Him", project: "insoles-solebrace", note: "Same kitchen, same body, same offer. Only the opening line changes." },
+    { name: "3, 2, 1 Reveal", project: "insoles-321-reveal", note: "Same countdown reveal, four different customers and their pain." },
+    { name: "Never Again", project: "insoles-neveragain", note: "Same structure, four different jobs, four different complaints." }
   ],
 
   /* Hero reel: the ads that play in the top section, split into three moving columns */
-  heroReel: ["stepprs-321-reveal", "facelove-photo-quiz", "klyr-man-interview", "dgraca-brut", "sunster-mascot",
-    "swarva-persimmon", "stepprs-doctor-tierlist", "revela-rosacea-elevator", "creatine-explainer", "bag-ugc",
-    "stepprs-xmas-fam", "sunster-grey-to-golden", "facelove-everlove-mascara", "clay-cartoon", "nineone-ofw"],
+  heroReel: ["insoles-321-reveal", "skincare-photo-quiz", "skin-corrector-interview", "sparkling-wine", "self-tanner-mascot",
+    "body-care-after-60", "insoles-doctor-tierlist", "rosacea-elevator", "creatine-explainer", "bag-ugc",
+    "insoles-xmas-fam", "self-tanner-grey-to-golden", "mascara-holiday", "clay-cartoon", "car-rental-ofw"],
 
   /* Featured films: shown large, one at a time, right after the hook wall */
   films: [
-    { id: "dgraca-brut", why: "Real bottle, foil and label footage cut together with AI scenes into one candlelit world, so the product looks exactly as it does on the shelf." },
-    { id: "facelove-photo-quiz", why: "A guessing game in the first second turns viewers into players, and the story of her skin 12 weeks ago keeps them watching to the end." },
-    { id: "stepprs-xmas-fam", why: "One Christmas list speaks to three different customers at once, then lands on a five-pair Black Friday bundle." }
+    { id: "sparkling-wine", why: "Real bottle, foil and label footage cut together with AI scenes into one candlelit world, so the product looks exactly as it does on the shelf." },
+    { id: "skincare-photo-quiz", why: "A guessing game in the first second turns viewers into players, and the story of her skin 12 weeks ago keeps them watching to the end." },
+    { id: "insoles-xmas-fam", why: "One Christmas list speaks to three different customers at once, then lands on a five-pair Black Friday bundle." }
   ],
 
   skills: [
     { name: "AI Video Ads", tag: "Product & DTC",
       text: "A product ad that opens on a hook, shows the problem, reveals your product and ends on a clear call to action.",
-      projects: ["dgraca-brut", "bag-ugc", "sunster-grey-to-golden", "dtc-supplement-vsl"] },
+      projects: ["sparkling-wine", "bag-ugc", "self-tanner-grey-to-golden", "dtc-supplement-vsl"] },
     { name: "Claude Video Automation", tag: "Claude Code pipelines",
       text: "I use Claude Code to automate the edit: one script builds all 4 hook variations, checks AI clips frame by frame for glitches and logo errors, adds captions and graphics, and exports platform-ready files. More versions to test, faster.",
-      projects: ["stepprs-solebrace", "stepprs-321-reveal", "stepprs-everyx", "stepprs-neveragain"] },
+      projects: ["insoles-solebrace", "insoles-321-reveal", "insoles-everyx", "insoles-neveragain"] },
     { name: "AI Avatars & UGC", tag: "Talking heads",
       text: "A realistic presenter who talks to your customer the way a creator would, in English, Danish or Taglish.",
-      projects: ["klyr-man-interview", "facelove-photo-quiz", "centrum-advance", "ugc-skincare"] },
+      projects: ["skin-corrector-interview", "skincare-photo-quiz", "multivitamin-breakfast", "ugc-skincare"] },
     { name: "AI Animation", tag: "Characters",
       text: "A mascot or character people remember, who explains your product, from clay-style to 3D cartoon.",
-      projects: ["swarva-persimmon", "sunster-mascot", "creatine-explainer", "cozy-clouds"] },
+      projects: ["body-care-after-60", "self-tanner-mascot", "creatine-explainer", "cozy-clouds"] },
     { name: "Scripts & Storyboards", tag: "Pre-production",
       text: "Already have a team? I write the hook, the script and a scene-by-scene storyboard, plus AI voiceovers matched to your audience.",
       projects: [], cta: "#storyboard" },
@@ -225,16 +225,16 @@ window.PORTFOLIO = {
      The big sideways-scrolling "You get 3 seconds" section under the hero.
      id = project to open when clicked, hook = the big line, sub = optional translation. */
   hookWall: [
-    { id: "facelove-photo-quiz", hook: "One of these photos is me at 40. I'm 60 now." },
-    { id: "klyr-man-interview", hook: "Four drinks sent to his table in 30 minutes." },
-    { id: "swarva-persimmon", hook: "Why it's harder to stay clean after 60." },
+    { id: "skincare-photo-quiz", hook: "One of these photos is me at 40. I'm 60 now." },
+    { id: "skin-corrector-interview", hook: "Four drinks sent to his table in 30 minutes." },
+    { id: "body-care-after-60", hook: "Why it's harder to stay clean after 60." },
     { id: "dtc-supplement-vsl", hook: "Your brain at 11:47 PM." },
-    { id: "stepprs-doctor-tierlist", hook: "A doctor ranks every insole. S tier to D tier." },
+    { id: "insoles-doctor-tierlist", hook: "A doctor ranks every insole. S tier to D tier." },
     { id: "clay-cartoon", hook: "I thought he was just getting old." },
-    { id: "sunster-mascot", hook: "Når selvbruneren gør dig orange", sub: "When the self-tanner turns you orange" },
+    { id: "self-tanner-mascot", hook: "Når selvbruneren gør dig orange", sub: "When the self-tanner turns you orange" },
     { id: "creatine-explainer", hook: "Your muscles have a secret battery." },
     { id: "bag-ugc", hook: "Your outfit isn't the problem." },
-    { id: "shiesty-zip-hoodie", hook: "POV: the anti-social hoodie" }
+    { id: "antisocial-hoodie", hook: "POV: the anti-social hoodie" }
   ],
 
   /* ---------- Photo ---------- */
@@ -256,31 +256,31 @@ window.PORTFOLIO = {
      if they're wrong. Any field left "" is hidden on the site.
   ------------------------------------------------------------------- */
   projects: [
-    /* ---- Stepprs: paid-social work for an 8-figure e-commerce brand (Nov 2026) ----
+    /* ---- Insole brand: paid-social work for an 8-figure e-commerce brand (Nov 2026) ----
        variants: extra hook versions shown as switchable tabs in the video dialog. */
     {
-      "id": "stepprs-321-reveal",
-      "brand": "Stepprs",
-      "title": "Stepprs: 3, 2, 1 Reveal (4 Hook Variations)",
-      "shortTitle": "Stepprs: 3, 2, 1 Reveal",
+      "id": "insoles-321-reveal",
+      "brand": "",
+      "title": "Insoles: 3, 2, 1 Reveal (4 Hook Variations)",
+      "shortTitle": "Insoles: 3, 2, 1 Reveal",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": true,
-      "video": { "type": "file", "src": "stepprs-321-steeltoe.mp4" },
-      "thumbnail": "stepprs-321-steeltoe.webp",
-      "preview": "stepprs-321-steeltoe-p.mp4",
+      "video": { "type": "file", "src": "insoles-321-steeltoe.mp4" },
+      "thumbnail": "insoles-321-steeltoe.webp",
+      "preview": "insoles-321-steeltoe-p.mp4",
       "variants": [
-        { "label": "Steel toe", "src": "stepprs-321-steeltoe.mp4", "thumbnail": "stepprs-321-steeltoe.webp", "hook": "My feet are killing me after work. Me: 3, 2, 1…" },
-        { "label": "Everyday pain", "src": "stepprs-321-girlfriend.mp4", "thumbnail": "stepprs-321-girlfriend.webp", "hook": "My feet hurt every single day. Me: 3, 2, 1…" },
-        { "label": "Heel pain", "src": "stepprs-321-heelpain.mp4", "thumbnail": "stepprs-321-heelpain.webp", "hook": "I hate waking up with heel pain. Me: 3, 2, 1…" },
-        { "label": "Walker", "src": "stepprs-321-walker.mp4", "thumbnail": "stepprs-321-walker.webp", "hook": "How do you walk 10k steps every day? Me: 3, 2, 1…" }
+        { "label": "Steel toe", "src": "insoles-321-steeltoe.mp4", "thumbnail": "insoles-321-steeltoe.webp", "hook": "My feet are killing me after work. Me: 3, 2, 1…" },
+        { "label": "Everyday pain", "src": "insoles-321-girlfriend.mp4", "thumbnail": "insoles-321-girlfriend.webp", "hook": "My feet hurt every single day. Me: 3, 2, 1…" },
+        { "label": "Heel pain", "src": "insoles-321-heelpain.mp4", "thumbnail": "insoles-321-heelpain.webp", "hook": "I hate waking up with heel pain. Me: 3, 2, 1…" },
+        { "label": "Walker", "src": "insoles-321-walker.mp4", "thumbnail": "insoles-321-walker.webp", "hook": "How do you walk 10k steps every day? Me: 3, 2, 1…" }
       ],
-      "summary": "Four 11-second shareable reveal ads for Stepprs massage insoles. A towel or hi-vis vest hides the shoes, a voice counts down 3, 2, 1, and the bright orange insoles are pulled out from under it, then pressed and walked on. Each version speaks to a different customer.",
+      "summary": "Four 11-second shareable reveal ads for a massage insole brand. A towel or hi-vis vest hides the shoes, a voice counts down 3, 2, 1, and the bright orange insoles are pulled out from under it, then pressed and walked on. Each version speaks to a different customer.",
       "audience": "Shift workers in steel-toe boots, people with everyday foot pain, people with morning heel pain, and daily walkers",
       "objective": "Get the ad shared: every version ends on a “send this to…” caption aimed at the viewer's friends or coworkers.",
       "concept": "A dropship-style countdown reveal. The orange glowing through a thin white towel teases the product before the pull.",
       "hook": "One relatable complaint on screen (“My feet are killing me after work”), then “Me:” and a spoken 3, 2, 1 countdown.",
-      "production": "AI scenes from approved keyframes in Google Flow, with the real Stepprs heel logo and node layout checked frame by frame and corrected where the AI got it wrong. Orange step-glow rings on the walk-out.",
+      "production": "AI scenes from approved keyframes in Google Flow, with the real heel logo and node layout checked frame by frame and corrected where the AI got it wrong. Orange step-glow rings on the walk-out.",
       "tools": ["Google Flow", "Nano Banana", "Gemini (voice)", "Claude Code", "FFmpeg"],
       "editing": "Cuts timed to the reference's beat, a caption swap from the complaint to the share line, countdown voiceover over the music bed, mixed to -14 LUFS.",
       "deliverables": "4 vertical (9:16) ads, about 11 seconds each, for TikTok, Reels, Meta and Snapchat.",
@@ -288,21 +288,21 @@ window.PORTFOLIO = {
       "duration": "0:11"
     },
     {
-      "id": "stepprs-everyx",
-      "brand": "Stepprs",
-      "title": "Stepprs: Everyone with Plantar Fasciitis Needs This (4 Hook Variations)",
-      "shortTitle": "Stepprs: Needs to See This",
+      "id": "insoles-everyx",
+      "brand": "",
+      "title": "Insoles: Everyone with Plantar Fasciitis Needs This (4 Hook Variations)",
+      "shortTitle": "Insoles: Needs to See This",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-everyx-v1.mp4" },
-      "thumbnail": "stepprs-everyx-v1.webp",
-      "preview": "stepprs-everyx-v1-p.mp4",
+      "video": { "type": "file", "src": "insoles-everyx-v1.mp4" },
+      "thumbnail": "insoles-everyx-v1.webp",
+      "preview": "insoles-everyx-v1-p.mp4",
       "variants": [
-        { "label": "Needs this", "src": "stepprs-everyx-v1.mp4", "thumbnail": "stepprs-everyx-v1.webp", "hook": "Everyone with PLANTAR FASCIITIS needs this" },
-        { "label": "Nobody talks", "src": "stepprs-everyx-v2.mp4", "thumbnail": "stepprs-everyx-v2.webp", "hook": "Nobody talks about THIS part of PLANTAR FASCIITIS" },
-        { "label": "Thank me later", "src": "stepprs-everyx-v3.mp4", "thumbnail": "stepprs-everyx-v3.webp", "hook": "PLANTAR FASCIITIS sufferers… THANK ME LATER" },
-        { "label": "Every morning", "src": "stepprs-everyx-v4.mp4", "thumbnail": "stepprs-everyx-v4.webp", "hook": "If your heels hurt EVERY morning, watch this" }
+        { "label": "Needs this", "src": "insoles-everyx-v1.mp4", "thumbnail": "insoles-everyx-v1.webp", "hook": "Everyone with PLANTAR FASCIITIS needs this" },
+        { "label": "Nobody talks", "src": "insoles-everyx-v2.mp4", "thumbnail": "insoles-everyx-v2.webp", "hook": "Nobody talks about THIS part of PLANTAR FASCIITIS" },
+        { "label": "Thank me later", "src": "insoles-everyx-v3.mp4", "thumbnail": "insoles-everyx-v3.webp", "hook": "PLANTAR FASCIITIS sufferers… THANK ME LATER" },
+        { "label": "Every morning", "src": "insoles-everyx-v4.mp4", "thumbnail": "insoles-everyx-v4.webp", "hook": "If your heels hurt EVERY morning, watch this" }
       ],
       "summary": "Four 10-second before-and-after ads. A different person in each version sits on the bed gripping a sore heel, the insole slides into their sneaker, and they walk toward the camera smiling.",
       "audience": "Adults 35+ with first-step-in-the-morning heel pain",
@@ -317,28 +317,28 @@ window.PORTFOLIO = {
       "duration": "0:10"
     },
     {
-      "id": "stepprs-neveragain",
-      "brand": "Stepprs",
-      "title": "Stepprs: I'm NEVER… Again (4 Hook Variations)",
-      "shortTitle": "Stepprs: Never Again",
+      "id": "insoles-neveragain",
+      "brand": "",
+      "title": "Insoles: I'm NEVER… Again (4 Hook Variations)",
+      "shortTitle": "Insoles: Never Again",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-neveragain-v1.mp4" },
-      "thumbnail": "stepprs-neveragain-v1.webp",
-      "preview": "stepprs-neveragain-v1-p.mp4",
+      "video": { "type": "file", "src": "insoles-neveragain-v1.mp4" },
+      "thumbnail": "insoles-neveragain-v1.webp",
+      "preview": "insoles-neveragain-v1-p.mp4",
       "variants": [
-        { "label": "Steel-toe boots", "src": "stepprs-neveragain-v1.mp4", "thumbnail": "stepprs-neveragain-v1.webp", "hook": "I'm NEVER wearing steel-toe boots again" },
-        { "label": "Mornings", "src": "stepprs-neveragain-v2.mp4", "thumbnail": "stepprs-neveragain-v2.webp", "hook": "I'm NEVER getting out of bed again" },
-        { "label": "Concrete floors", "src": "stepprs-neveragain-v3.mp4", "thumbnail": "stepprs-neveragain-v3.webp", "hook": "I'm DONE walking on concrete for 10 hours a day" },
-        { "label": "Quit my job", "src": "stepprs-neveragain-v4.mp4", "thumbnail": "stepprs-neveragain-v4.webp", "hook": "My feet are BEGGING me to quit my job" }
+        { "label": "Steel-toe boots", "src": "insoles-neveragain-v1.mp4", "thumbnail": "insoles-neveragain-v1.webp", "hook": "I'm NEVER wearing steel-toe boots again" },
+        { "label": "Mornings", "src": "insoles-neveragain-v2.mp4", "thumbnail": "insoles-neveragain-v2.webp", "hook": "I'm NEVER getting out of bed again" },
+        { "label": "Concrete floors", "src": "insoles-neveragain-v3.mp4", "thumbnail": "insoles-neveragain-v3.webp", "hook": "I'm DONE walking on concrete for 10 hours a day" },
+        { "label": "Quit my job", "src": "insoles-neveragain-v4.mp4", "thumbnail": "insoles-neveragain-v4.webp", "hook": "My feet are BEGGING me to quit my job" }
       ],
       "summary": "Four 12-second comedy ads. A construction worker, a man getting out of bed, a warehouse worker and a store worker are fed up with their feet, then the insoles arrive and each one ends jumping for joy.",
       "audience": "Steel-toe boot wearers, 12-hour shift workers and people with morning foot pain",
       "objective": "Turn a dramatic, relatable complaint into a quick before-and-after that ends on the product.",
       "concept": "Two captions only: the dramatic “I'm NEVER…” complaint, then the payoff (“The insoles that changed my life”).",
       "hook": "“I'm NEVER wearing steel-toe boots again 😩” on a worker sitting on a pallet, rubbing his foot.",
-      "production": "AI characters in Google Flow, with real Stepprs footage for unboxing and product shots so the logo and nodes are always correct. Props and set dressing kept consistent shot to shot.",
+      "production": "AI characters in Google Flow, with real product footage for unboxing and product shots so the logo and nodes are always correct. Props and set dressing kept consistent shot to shot.",
       "tools": ["Google Flow", "Claude Code", "FFmpeg", "Demucs (audio cleanup)"],
       "editing": "Cut times, caption style and audio copied from the brand's reference ad, unboxing sounds cleaned from the music track.",
       "deliverables": "4 vertical (9:16) ads, 12.3 seconds each.",
@@ -346,25 +346,25 @@ window.PORTFOLIO = {
       "duration": "0:12"
     },
     {
-      "id": "stepprs-solebrace",
-      "brand": "Stepprs",
-      "title": "Stepprs: Black Friday Gift for Him (4 Hook Variations)",
-      "shortTitle": "Stepprs: BFCM Gift for Him",
+      "id": "insoles-solebrace",
+      "brand": "",
+      "title": "Insoles: Black Friday Gift for Him (4 Hook Variations)",
+      "shortTitle": "Insoles: BFCM Gift for Him",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-solebrace-v1.mp4" },
-      "thumbnail": "stepprs-solebrace-v1.webp",
-      "preview": "stepprs-solebrace-v1-p.mp4",
+      "video": { "type": "file", "src": "insoles-solebrace-v1.mp4" },
+      "thumbnail": "insoles-solebrace-v1.webp",
+      "preview": "insoles-solebrace-v1-p.mp4",
       "variants": [
-        { "label": "On his feet", "src": "stepprs-solebrace-v1.mp4", "thumbnail": "stepprs-solebrace-v1.webp", "hook": "If your husband works on his feet all day…" },
-        { "label": "Steel toe boots", "src": "stepprs-solebrace-v2.mp4", "thumbnail": "stepprs-solebrace-v2.webp", "hook": "If your husband wears steel toe boots…" },
-        { "label": "Works hard", "src": "stepprs-solebrace-v3.mp4", "thumbnail": "stepprs-solebrace-v3.webp", "hook": "For the men who work hard for their families ❤️" },
-        { "label": "Hard worker", "src": "stepprs-solebrace-v4.mp4", "thumbnail": "stepprs-solebrace-v4.webp", "hook": "If your husband is a hard worker" }
+        { "label": "On his feet", "src": "insoles-solebrace-v1.mp4", "thumbnail": "insoles-solebrace-v1.webp", "hook": "If your husband works on his feet all day…" },
+        { "label": "Steel toe boots", "src": "insoles-solebrace-v2.mp4", "thumbnail": "insoles-solebrace-v2.webp", "hook": "If your husband wears steel toe boots…" },
+        { "label": "Works hard", "src": "insoles-solebrace-v3.mp4", "thumbnail": "insoles-solebrace-v3.webp", "hook": "For the men who work hard for their families ❤️" },
+        { "label": "Hard worker", "src": "insoles-solebrace-v4.mp4", "thumbnail": "insoles-solebrace-v4.webp", "hook": "If your husband is a hard worker" }
       ],
       "summary": "Four 50-second Black Friday ads aimed at wives buying for their husbands. A woman in her kitchen holds up the insoles and explains why her husband needs them, with b-roll of him at work, benefit chips and an “up to 75% off” offer card.",
       "audience": "Women shopping for a husband who works on his feet",
-      "objective": "Sell Stepprs as the Black Friday gift for the hard worker in the family.",
+      "objective": "Sell the insoles as the Black Friday gift for the hard worker in the family.",
       "concept": "A gift-giver talking head: one hook line per version, the same proven body, and the offer at the end.",
       "hook": "“If your husband works on his feet all day…” as the top banner over the insoles in hand.",
       "production": "Kitchen scenes generated in Google Flow from six real product reference photos, so the heel logo and nodes came out right. Frozen frames at the end of AI clips found and cut automatically.",
@@ -375,45 +375,45 @@ window.PORTFOLIO = {
       "duration": "0:50"
     },
     {
-      "id": "stepprs-doctor-tierlist",
-      "brand": "Stepprs",
-      "title": "Stepprs: Doctor Ranks Insoles (Tier List)",
-      "shortTitle": "Stepprs: Insole Tier List",
+      "id": "insoles-doctor-tierlist",
+      "brand": "",
+      "title": "Insoles: Doctor Ranks Insoles (Tier List)",
+      "shortTitle": "Insoles: Insole Tier List",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-doctor-tierlist.mp4" },
-      "thumbnail": "stepprs-doctor-tierlist.webp",
-      "preview": "stepprs-doctor-tierlist-p.mp4",
-      "summary": "A 74-second expert-style ad. A doctor on camera ranks popular insoles from S to D tier, from custom orthotics and drugstore brands down to cheap marketplace pairs, and explains why Stepprs earns the top spot.",
+      "video": { "type": "file", "src": "insoles-doctor-tierlist.mp4" },
+      "thumbnail": "insoles-doctor-tierlist.webp",
+      "preview": "insoles-doctor-tierlist-p.mp4",
+      "summary": "A 74-second expert-style ad. A doctor on camera ranks popular insoles from S to D tier, from custom orthotics and drugstore brands down to cheap marketplace pairs, and explains why the advertised pair earns the top spot.",
       "audience": "Problem-aware shoppers comparing insoles before they buy",
       "objective": "Win the comparison: answer “why not just buy the cheap ones?” before the viewer asks.",
       "concept": "The tier-list format people already binge: the ranking builds curiosity, and every placement is a reason to believe.",
       "hook": "An expert talking head with an empty S–D tier board below him.",
       "production": "AI doctor presenter with product logos dropped into the tier board as he talks.",
       "tools": ["AI avatar", "Claude Code", "FFmpeg"],
-      "editing": "Word-by-word captions between the presenter and the animated tier board, product cut-ins when Stepprs lands.",
+      "editing": "Word-by-word captions between the presenter and the animated tier board, product cut-ins when the product lands.",
       "deliverables": "74-second vertical (9:16) ad.",
       "cardHook": "A doctor ranks every insole, S tier to D tier.",
       "duration": "1:14"
     },
     {
-      "id": "stepprs-xmas-fam",
-      "brand": "Stepprs",
-      "title": "Stepprs: What I'm Getting My Whole Fam for Xmas",
-      "shortTitle": "Stepprs: Xmas Fam List",
+      "id": "insoles-xmas-fam",
+      "brand": "",
+      "title": "Insoles: What I'm Getting My Whole Fam for Xmas",
+      "shortTitle": "Insoles: Xmas Fam List",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-xmas-fam.mp4" },
-      "thumbnail": "stepprs-xmas-fam.webp",
-      "preview": "stepprs-xmas-fam-p.mp4",
-      "summary": "An 86-second holiday UGC ad. A creator at her kitchen table walks through her Christmas list, ticking off Dad, Mum, her brother and Grandma, and shows why everyone is getting a pair of Stepprs this Black Friday.",
+      "video": { "type": "file", "src": "insoles-xmas-fam.mp4" },
+      "thumbnail": "insoles-xmas-fam.webp",
+      "preview": "insoles-xmas-fam-p.mp4",
+      "summary": "An 86-second holiday UGC ad. A creator at her kitchen table walks through her Christmas list, ticking off Dad, Mum, her brother and Grandma, and shows why everyone is getting a pair this Black Friday.",
       "audience": "Holiday shoppers buying for the whole family",
-      "objective": "Make Stepprs the easy Black Friday gift for everyone on the list, and drive multi-pair orders.",
+      "objective": "Make the insoles the easy Black Friday gift for everyone on the list, and drive multi-pair orders.",
       "concept": "A “my Xmas list” checklist: each family member gets a quick scene showing why their feet hurt, then a five-pair reveal.",
       "hook": "“What I'm getting my whole fam for Xmas” over a cozy creator talking to camera.",
-      "production": "AI family scenes in Google Flow (Dad in the warehouse, Mum in a corridor, Grandma at home) mixed with real Stepprs footage for every product moment. Heel logos tracked and fixed frame by frame where needed. Revised through a client feedback round.",
+      "production": "AI family scenes in Google Flow (Dad in the warehouse, Mum in a corridor, Grandma at home) mixed with real product footage for every product moment. Heel logos tracked and fixed frame by frame where needed. Revised through a client feedback round.",
       "tools": ["Google Flow", "Whisper (transcript checks)", "Claude Code", "FFmpeg"],
       "editing": "Animated checklist with ticks, word-by-word captions, a five-pairs reveal, a 90-day guarantee badge and a warm grade on the creator footage.",
       "deliverables": "86-second vertical (9:16) ad, part of a 4-hook set.",
@@ -421,18 +421,18 @@ window.PORTFOLIO = {
       "duration": "1:26"
     },
     {
-      "id": "stepprs-bf-urgency",
-      "brand": "Stepprs",
-      "title": "Stepprs: Black Friday, Ends Midnight",
-      "shortTitle": "Stepprs: BF Ends Midnight",
+      "id": "insoles-bf-urgency",
+      "brand": "",
+      "title": "Insoles: Black Friday, Ends Midnight",
+      "shortTitle": "Insoles: BF Ends Midnight",
       "category": "8-Figure E-commerce",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "stepprs-bf-urgency.mp4" },
-      "thumbnail": "stepprs-bf-urgency.webp",
-      "preview": "stepprs-bf-urgency-p.mp4",
+      "video": { "type": "file", "src": "insoles-bf-urgency.mp4" },
+      "thumbnail": "insoles-bf-urgency.webp",
+      "preview": "insoles-bf-urgency-p.mp4",
       "summary": "A 49-second Black Friday urgency ad: fast product shots, a pinned “Up to 75% off, ends midnight” badge, massage-point close-ups and a real bundle-pricing card so the viewer knows exactly what to buy.",
-      "audience": "Warm shoppers who already know Stepprs and are waiting for a deal",
+      "audience": "Warm shoppers who already know the brand and are waiting for a deal",
       "objective": "Turn Black Friday traffic into orders before the sale ends.",
       "concept": "Most-aware urgency: no long story, just the offer, the proof and the deadline.",
       "hook": "“UP TO 75% OFF! ENDS MIDNIGHT” from the first frame.",
@@ -444,22 +444,22 @@ window.PORTFOLIO = {
       "duration": "0:49"
     },
     {
-      "id": "klyr-man-interview",
-      "brand": "Klyr",
-      "shortTitle": "Klyr: Street Interview VSL",
-      "title": "Klyr Skin Corrector Pro: The Bar Interview (Full VSL)",
+      "id": "skin-corrector-interview",
+      "brand": "",
+      "shortTitle": "Skin Corrector: Street Interview VSL",
+      "title": "Men's Skin Corrector: The Bar Interview (Full VSL)",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "klyr-man-interview.mp4" },
-      "thumbnail": "klyr-man-interview.webp",
-      "preview": "klyr-man-interview-p.mp4",
-      "summary": "A 3-minute street-interview VSL for Klyr's men's skin corrector. A host with a mic finds the man at the bar who's had drinks sent to his table all night, follows him home the next morning, and gets him to show his secret: a tinted corrector that hides dark spots and under-eye bags with no shine, no chalkiness and no makeup look.",
+      "video": { "type": "file", "src": "skin-corrector-interview.mp4" },
+      "thumbnail": "skin-corrector-interview.webp",
+      "preview": "skin-corrector-interview-p.mp4",
+      "summary": "A 3-minute street-interview VSL for a men's skin corrector. A host with a mic finds the man at the bar who's had drinks sent to his table all night, follows him home the next morning, and gets him to show his secret: a tinted corrector that hides dark spots and under-eye bags with no shine, no chalkiness and no makeup look.",
       "audience": "Men who want to look sharper without wearing makeup",
-      "objective": "Sell Klyr Skin Corrector Pro by turning a curious interview into a live demo, then closing on the Christmas sale, shade matching and a 30-day guarantee.",
+      "objective": "Sell the corrector by turning a curious interview into a live demo, then closing on the Christmas sale, shade matching and a 30-day guarantee.",
       "concept": "Man-on-the-street interview format: the viewer is the host's curiosity. The bar sets up the payoff, the morning-after visit gives the reveal, and the demo happens on camera.",
       "hook": "This man has had four different… send drinks to his table in thirty minutes. Let's go find out why.",
-      "production": "The same two AI characters, host and interviewee, kept consistent across a night bar scene, an apartment hallway, a bathroom demo and extreme skin close-ups, with the real Klyr bottle and site pages cut in.",
+      "production": "The same two AI characters, host and interviewee, kept consistent across a night bar scene, an apartment hallway, a bathroom demo and extreme skin close-ups, with the real bottle and site pages cut in.",
       "tools": [],
       "editing": "Word-by-word captions with key words highlighted in yellow, close-up skin inserts for proof, product and offer screens for the close.",
       "deliverables": "1 vertical (9:16) VSL, 3:21.",
@@ -468,17 +468,17 @@ window.PORTFOLIO = {
       "duration": "3:21"
     },
     {
-      "id": "swarva-persimmon",
-      "brand": "Swarva",
-      "shortTitle": "Swarva: Clean After 60",
-      "title": "Swarva Persimmon: Why It's Harder to Stay Clean After 60",
+      "id": "body-care-after-60",
+      "brand": "",
+      "shortTitle": "Body Care: Clean After 60",
+      "title": "Body Care: Why It's Harder to Stay Clean After 60",
       "category": "AI Animation & Characters",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "swarva-persimmon.mp4" },
-      "thumbnail": "swarva-persimmon.webp",
-      "preview": "swarva-persimmon-p.mp4",
-      "summary": "A 36-second 3D-animated opener for Swarva Persimmon. It names a problem families notice but rarely say out loud, the 'old person smell', then explains the science behind it: after 60 the skin produces 2-nonenal, and everyday washing stops being enough.",
+      "video": { "type": "file", "src": "body-care-after-60.mp4" },
+      "thumbnail": "body-care-after-60.webp",
+      "preview": "body-care-after-60-p.mp4",
+      "summary": "A 36-second 3D-animated opener for a persimmon body-care brand. It names a problem families notice but rarely say out loud, the 'old person smell', then explains the science behind it: after 60 the skin produces 2-nonenal, and everyday washing stops being enough.",
       "audience": "People over 60 and the adult children who care for them",
       "objective": "Make a sensitive problem easy to talk about and set up the product as the fix.",
       "concept": "Warm, Pixar-style 3D characters take the sting out of an awkward topic, then the camera dives into the skin to show the 2-nonenal molecule.",
@@ -492,17 +492,17 @@ window.PORTFOLIO = {
       "duration": "0:36"
     },
     {
-      "id": "dgraca-brut",
-      "brand": "D.Graça",
-      "title": "D.Graça Espumante do Douro Brut: An Unexpected Origin",
-      "shortTitle": "D.Graça Brut Sparkling Wine",
+      "id": "sparkling-wine",
+      "brand": "",
+      "title": "Sparkling Wine: An Unexpected Origin",
+      "shortTitle": "Sparkling Wine",
       "category": "Product & DTC Ads",
       "aspect": "9:16",
       "featured": false,
-      "video": { "type": "file", "src": "dgraca-brut.mp4" },
-      "thumbnail": "dgraca-brut.webp",
-      "preview": "dgraca-brut-p.mp4",
-      "summary": "A 20-second premium paid-social ad for D.Graça Brut, a traditional-method sparkling wine from Portugal's Douro. A cork releases, bubbles rise, she sips, and the real bottle, foil and label close the story in warm candlelight.",
+      "video": { "type": "file", "src": "sparkling-wine.mp4" },
+      "thumbnail": "sparkling-wine.webp",
+      "preview": "sparkling-wine-p.mp4",
+      "summary": "A 20-second premium paid-social ad for a traditional-method sparkling wine from Portugal's Douro. A cork releases, bubbles rise, she sips, and the real bottle, foil and label close the story in warm candlelight.",
       "audience": "Wine lovers who would not expect great sparkling wine from the Douro",
       "objective": "Introduce a Douro sparkling wine with a premium, sensory feel and keep the real bottle exactly as it looks on the shelf.",
       "concept": "“An unexpected origin.” A candlelit evening in one warm world: cork, bubbles, a sip, a pour and a raised glass, then the hero bottle and the end card.",
@@ -515,19 +515,19 @@ window.PORTFOLIO = {
       "duration": "0:20"
     },
     {
-      "id": "sunster-grey-to-golden",
-      "brand": "Sunster",
-      "title": "Sunster Self-Tanner: Grey to Golden (Danish)",
-      "shortTitle": "Sunster: Grey to Golden",
+      "id": "self-tanner-grey-to-golden",
+      "brand": "",
+      "title": "Self-Tanner: Grey to Golden (Danish)",
+      "shortTitle": "Self-Tanner: Grey to Golden",
       "category": "Product & DTC Ads",
       "aspect": "9:16",
       "featured": true,
       "video": {
         "type": "file",
-        "src": "sunster-grey-to-golden.mp4"
+        "src": "self-tanner-grey-to-golden.mp4"
       },
-      "thumbnail": "sunster-grey-to-golden.webp",
-      "summary": "A Danish-language DTC ad for Sunster self-tanner that follows one night from winter-pale to golden: the 22:00 routine, the glow developing overnight, the 07:00 reveal, and a friend asking if she's been on vacation.",
+      "thumbnail": "self-tanner-grey-to-golden.webp",
+      "summary": "A Danish-language DTC ad for a self-tanner that follows one night from winter-pale to golden: the 22:00 routine, the glow developing overnight, the 07:00 reveal, and a friend asking if she's been on vacation.",
       "audience": "Danish women who feel pale during the long, sunless winter",
       "objective": "Show the full routine and believable results, then drive purchases of the self-tanning set.",
       "concept": "A time-stamped night-to-morning story (22:00 to 07:00 to Day 5) that makes the result feel real and the routine feel easy.",
@@ -538,38 +538,38 @@ window.PORTFOLIO = {
       "deliverables": "30-second vertical (9:16) ad in Danish for TikTok, Reels and Shorts.",
       "cardHook": "Vinterbleg? (Winter pale?)",
       "duration": "0:30",
-      "preview": "sunster-grey-to-golden-p.mp4"
+      "preview": "self-tanner-grey-to-golden-p.mp4"
     },
     {
-      "id": "sunster-mascot",
-      "brand": "Sunster",
-      "title": "Sunster Self-Tanner: Mousse Mascot (Danish)",
-      "shortTitle": "Sunster: Mousse Mascot",
+      "id": "self-tanner-mascot",
+      "brand": "",
+      "title": "Self-Tanner: Mousse Mascot (Danish)",
+      "shortTitle": "Self-Tanner: Mousse Mascot",
       "category": "Product & DTC Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "sunster-mascot.mp4"
+        "src": "self-tanner-mascot.mp4"
       },
-      "thumbnail": "sunster-mascot.webp",
-      "summary": "A Danish-language DTC ad starring an animated mousse mascot who calls out common self-tanner problems, then introduces Sunster Mousse as the fix, backed by ratings and a risk-free trial.",
+      "thumbnail": "self-tanner-mascot.webp",
+      "summary": "A Danish-language DTC ad starring an animated mousse mascot who calls out common self-tanner problems, then introduces the mousse as the fix, backed by ratings and a risk-free trial.",
       "audience": "Danish women frustrated by streaky, orange self-tan results",
-      "objective": "Turn common self-tanner frustrations into a reason to try Sunster, and drive trial sign-ups.",
+      "objective": "Turn common self-tanner frustrations into a reason to try the mousse, and drive trial sign-ups.",
       "concept": "Problem-solution DTC ad with a lovable product mascot as the narrator, so the pain points feel playful instead of preachy.",
       "hook": "“Når selvbruneren gør dig orange” (When the self-tanner turns you orange). The mascot gasps: “Åh nej… ikke igen.” (Oh no… not again.)",
       "production": "A 3D animated foam mascot combined with realistic product and skin shots: pain points (streaks, orange hands, the smell), the product reveal, application with a tanning mitt, and a before-and-after leg comparison.",
       "tools": [],
-      "editing": "Danish captions and animated checklist cards (✗ streaks, ✗ orange hands, ✗ the smell, then ✓ natural glow, ✓ no streaks, ✓ no orange), sparkle effects, and a star-rating social proof scene (4.6 stars, 1,100+ reviews, loved by 50,000+ Danish women). CTA: “Prøv risikofrit i 45 dage” (Try it risk-free for 45 days), sunster.dk.",
+      "editing": "Danish captions and animated checklist cards (✗ streaks, ✗ orange hands, ✗ the smell, then ✓ natural glow, ✓ no streaks, ✓ no orange), sparkle effects, and a star-rating social proof scene (4.6 stars, 1,100+ reviews, loved by 50,000+ Danish women). CTA: “Prøv risikofrit i 45 dage” (Try it risk-free for 45 days).",
       "deliverables": "32-second vertical (9:16) ad in Danish for TikTok, Reels and Shorts.",
       "cardHook": "Når selvbruneren gør dig orange (When the self-tanner turns you orange)",
       "duration": "0:32",
-      "preview": "sunster-mascot-p.mp4"
+      "preview": "self-tanner-mascot-p.mp4"
     },
     {
       "id": "bag-ugc",
-      "brand": "CARRIE",
-      "title": "CARRIE Handbag Commercial",
+      "brand": "",
+      "title": "Handbag Commercial",
       "category": "Product & DTC Ads",
       "aspect": "9:16",
       "featured": true,
@@ -592,27 +592,27 @@ window.PORTFOLIO = {
       ],
       "editing": "Final assembly, captions and sound design in CapCut. Background music generated with Gemini.",
       "deliverables": "",
-      "shortTitle": "CARRIE Handbag",
+      "shortTitle": "Handbag Commercial",
       "marquee": "Your outfit isn’t the problem",
       "cardHook": "Your outfit isn’t the problem… but something’s missing.",
       "duration": "0:26",
       "preview": "bag-ugc-p.mp4"
     },
     {
-      "id": "facelove-photo-quiz",
-      "brand": "Facelove",
-      "title": "Facelove: Photo Quiz (AI Avatar Ad)",
-      "shortTitle": "Facelove: Photo Quiz",
+      "id": "skincare-photo-quiz",
+      "brand": "",
+      "title": "Skincare: Photo Quiz (AI Avatar Ad)",
+      "shortTitle": "Skincare: Photo Quiz",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "facelove-photo-quiz.mp4"
+        "src": "skincare-photo-quiz.mp4"
       },
-      "thumbnail": "facelove-photo-quiz.webp",
-      "preview": "facelove-photo-quiz-p.mp4",
-      "summary": "A 30-second sample ad for Facelove led by a realistic AI avatar: a 60-year-old woman shows two photos of herself, one at 40 and one from last week, asks viewers to guess which is which, then tells the story of how her skin looked 12 weeks ago.",
+      "thumbnail": "skincare-photo-quiz.webp",
+      "preview": "skincare-photo-quiz-p.mp4",
+      "summary": "A 30-second sample skincare ad led by a realistic AI avatar: a 60-year-old woman shows two photos of herself, one at 40 and one from last week, asks viewers to guess which is which, then tells the story of how her skin looked 12 weeks ago.",
       "audience": "Women 50 and over who are worried about wrinkles, fine lines and dark spots",
       "objective": "Stop the scroll with an interactive guessing game, drive comments, and keep viewers watching until the reveal.",
       "concept": "An engagement-bait photo quiz. A countdown over a side-by-side of two photos, then the presenter talks straight to camera: “I look BETTER right now than I did at 40. But 12 weeks ago, I didn’t.”",
@@ -629,20 +629,20 @@ window.PORTFOLIO = {
       "duration": "0:29"
     },
     {
-      "id": "revela-rosacea-elevator",
-      "brand": "Revela",
-      "title": "Revela: Overheard in the Elevator (Trial Ad)",
-      "shortTitle": "Revela: The Elevator",
+      "id": "rosacea-elevator",
+      "brand": "",
+      "title": "Rosacea Cream: Overheard in the Elevator (Trial Ad)",
+      "shortTitle": "Rosacea Cream: The Elevator",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "revela-rosacea-elevator.mp4"
+        "src": "rosacea-elevator.mp4"
       },
-      "thumbnail": "revela-rosacea-elevator.webp",
-      "preview": "revela-rosacea-elevator-p.mp4",
-      "summary": "A 35-second story-led trial ad for Revela. In a Seoul office elevator, two women whisper in Korean about a foreigner's red cheeks, not knowing she understands every word. She turns around, explains it's rosacea, and admits she has just bought another cream.",
+      "thumbnail": "rosacea-elevator.webp",
+      "preview": "rosacea-elevator-p.mp4",
+      "summary": "A 35-second story-led trial ad for a rosacea cream. In a Seoul office elevator, two women whisper in Korean about a foreigner's red cheeks, not knowing she understands every word. She turns around, explains it's rosacea, and admits she has just bought another cream.",
       "audience": "Women living with facial redness and rosacea",
       "objective": "Hold attention with an awkward, relatable moment so the viewer feels the frustration before the product is introduced.",
       "concept": "Overheard gossip that turns into an honest conversation: the strangers' embarrassment flips to empathy once she speaks up.",
@@ -655,20 +655,20 @@ window.PORTFOLIO = {
       "duration": "0:35"
     },
     {
-      "id": "facelove-everlove-mascara",
-      "brand": "Facelove",
-      "title": "Facelove: Everlove Lash Fusing Mascara (Holiday Story Ad)",
-      "shortTitle": "Facelove: Everlove Mascara",
+      "id": "mascara-holiday",
+      "brand": "",
+      "title": "Mascara: Holiday Story Ad",
+      "shortTitle": "Mascara: Holiday Story",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "facelove-everlove-mascara.mp4"
+        "src": "mascara-holiday.mp4"
       },
-      "thumbnail": "facelove-everlove-mascara.webp",
-      "preview": "facelove-everlove-mascara-p.mp4",
-      "summary": "A 45-second holiday mini-drama for Everlove lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.",
+      "thumbnail": "mascara-holiday.webp",
+      "preview": "mascara-holiday-p.mp4",
+      "summary": "A 45-second holiday mini-drama for a lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.",
       "audience": "Women 50 and over whose lashes have thinned with age",
       "objective": "Pull viewers into a relatable neighborhood story, then make the product the turning point with a visible before-and-after on screen.",
       "concept": "A short Christmas-season story told like a TV drama: a stunned husband, a jealous wife, a cookie-plate visit to the neighbor, and a one-eye mascara test that settles it.",
@@ -758,17 +758,17 @@ window.PORTFOLIO = {
       "preview": "cozy-clouds-p.mp4"
     },
     {
-      "id": "uhp-sample",
-      "brand": "UHP Wellness",
-      "title": "UHP Wellness AI Video Sample",
+      "id": "wellness-sample",
+      "brand": "",
+      "title": "Wellness AI Video Sample",
       "category": "Product & DTC Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "uhp-sample.mp4"
+        "src": "wellness-sample.mp4"
       },
-      "thumbnail": "uhp-sample.webp",
+      "thumbnail": "wellness-sample.webp",
       "summary": "A wellness commercial sample produced against a potential client's brief and submitted.",
       "audience": "Busy professionals and business owners",
       "objective": "Follow a client brief, develop a commercial visual direction, and deliver a sample.",
@@ -778,10 +778,10 @@ window.PORTFOLIO = {
       "tools": [],
       "editing": "",
       "deliverables": "Submitted video sample for a potential client.",
-      "shortTitle": "UHP Wellness",
+      "shortTitle": "Wellness Sample",
       "cardHook": "Your business has a system. What about your health?",
       "duration": "0:32",
-      "preview": "uhp-sample-p.mp4"
+      "preview": "wellness-sample-p.mp4"
     },
     {
       "id": "creatine-explainer",
@@ -815,20 +815,20 @@ window.PORTFOLIO = {
       "preview": "creatine-explainer-p.mp4"
     },
     {
-      "id": "shiesty-zip-hoodie",
-      "brand": "Shiesty Zip",
-      "title": "Shiesty Zip: The Anti-Social Hoodie (UGC POV Ad)",
-      "shortTitle": "Shiesty Zip Hoodie",
+      "id": "antisocial-hoodie",
+      "brand": "",
+      "title": "Hoodie: The Anti-Social Hoodie (UGC POV Ad)",
+      "shortTitle": "Anti-Social Hoodie",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "shiesty-zip-hoodie.mp4"
+        "src": "antisocial-hoodie.mp4"
       },
-      "thumbnail": "shiesty-zip-hoodie.webp",
-      "preview": "shiesty-zip-hoodie-p.mp4",
-      "summary": "A 9-second TikTok-style POV sample ad for the Shiesty Zip hoodie, a full-zip hoodie that zips all the way up over the face.",
+      "thumbnail": "antisocial-hoodie.webp",
+      "preview": "antisocial-hoodie-p.mp4",
+      "summary": "A 9-second TikTok-style POV sample ad for a hoodie, a full-zip hoodie that zips all the way up over the face.",
       "audience": "Young streetwear buyers on TikTok and Instagram",
       "objective": "Show the product’s one standout feature in a few seconds and push viewers to the link in bio.",
       "concept": "A native POV trend format: one model on a foggy, neon-lit city street at night zips the hoodie up over his face, then pulls the hood on.",
@@ -841,18 +841,18 @@ window.PORTFOLIO = {
       "duration": "0:09"
     },
     {
-      "id": "nineone",
-      "brand": "NineOne Car Rental Services",
-      "title": "NineOne Car Rental: Christmas Homecoming",
+      "id": "car-rental",
+      "brand": "",
+      "title": "Car Rental: Christmas Homecoming",
       "category": "Client Work",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "nineone.mp4"
+        "src": "car-rental.mp4"
       },
-      "thumbnail": "nineone.webp",
-      "summary": "A Christmas campaign for NineOne Car Rental Services about making the trip home for the holidays.",
+      "thumbnail": "car-rental.webp",
+      "summary": "A Christmas campaign for a car rental company about making the trip home for the holidays.",
       "audience": "Families traveling home for the holidays",
       "objective": "Promote the fleet and rental availability.",
       "concept": "",
@@ -863,8 +863,8 @@ window.PORTFOLIO = {
       "deliverables": "",
       "caseStudy": {
         "videos": [
-          "nineone",
-          "nineone-ofw"
+          "car-rental",
+          "car-rental-ofw"
         ],
         "brief": "Keep a car rental business visible on social media with vehicle ads, rental offers, availability updates and seasonal promotions.",
         "audience": "Families heading home for Christmas, plus a Taglish version for Overseas Filipino Workers (OFWs) landing in the Philippines.",
@@ -873,25 +873,25 @@ window.PORTFOLIO = {
         "consistency": "",
         "finalDeliverable": ""
       },
-      "shortTitle": "NineOne Christmas",
+      "shortTitle": "Car Rental Christmas",
       "marquee": "This Christmas, make your way home",
       "cardHook": "This Christmas, make your way home.",
       "duration": "0:53",
-      "preview": "nineone-p.mp4"
+      "preview": "car-rental-p.mp4"
     },
     {
-      "id": "nineone-ofw",
-      "brand": "NineOne Car Rental Services",
-      "shortTitle": "NineOne OFW",
-      "title": "NineOne Car Rental: OFW Airport Pickup",
+      "id": "car-rental-ofw",
+      "brand": "",
+      "shortTitle": "Car Rental OFW",
+      "title": "Car Rental: OFW Airport Pickup",
       "category": "Client Work",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "nineone-ofw.mp4"
+        "src": "car-rental-ofw.mp4"
       },
-      "thumbnail": "nineone-ofw.webp",
+      "thumbnail": "car-rental-ofw.webp",
       "summary": "A Taglish airport-homecoming ad for OFWs arriving in the Philippines who need a ride home.",
       "audience": "Overseas Filipino Workers (OFWs) and their families",
       "objective": "",
@@ -904,7 +904,7 @@ window.PORTFOLIO = {
       "marquee": "Ready na umuwi sa Pinas?",
       "cardHook": "Ready na umuwi sa Pinas? May ride ka na ba?",
       "duration": "0:28",
-      "preview": "nineone-ofw-p.mp4"
+      "preview": "car-rental-ofw-p.mp4"
     },
     {
       "id": "dtc-supplement-vsl",
@@ -1013,44 +1013,44 @@ window.PORTFOLIO = {
       "preview": "ugc-skincare-p.mp4"
     },
     {
-      "id": "centrum-advance",
-      "brand": "Centrum",
-      "title": "Centrum Advance: Healthy Breakfast, Zero Complications",
-      "shortTitle": "Centrum Advance",
+      "id": "multivitamin-breakfast",
+      "brand": "",
+      "title": "Multivitamin: Healthy Breakfast, Zero Complications",
+      "shortTitle": "Multivitamin Breakfast",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "centrum-advance.mp4"
+        "src": "multivitamin-breakfast.mp4"
       },
-      "thumbnail": "centrum-advance.webp",
-      "summary": "A talking-head wellness ad that opens with an easy banana-berry smoothie recipe, then introduces Centrum Advance multivitamins as the way to cover the nutritional gaps one breakfast can't.",
+      "thumbnail": "multivitamin-breakfast.webp",
+      "summary": "A talking-head wellness ad that opens with an easy banana-berry smoothie recipe, then introduces a multivitamin as the way to cover the nutritional gaps one breakfast can't.",
       "audience": "Health-conscious adults looking for a simple daily routine",
       "objective": "Build trust with a useful tip first, then introduce the product as a natural next step.",
       "concept": "Value first, product second: a quick breakfast recipe earns attention before the multivitamin appears.",
       "hook": "Healthy breakfast. Zero complications. “Here's something interesting. A healthy breakfast doesn't have to be complicated.”",
-      "production": "An AI talking-head presenter, a recipe demo with ingredient labels (banana, berries, plain yogurt, milk), blending and pouring shots, and product hero shots of Centrum Advance.",
+      "production": "An AI talking-head presenter, a recipe demo with ingredient labels (banana, berries, plain yogurt, milk), blending and pouring shots, and product hero shots of the multivitamin.",
       "tools": [],
       "editing": "Word-by-word captions with highlighted keywords, animated on-screen titles (“Vitamins + Protein + Calcium”, “Variety Matters”), and an end card: “Your daily routine, made simple.”",
       "deliverables": "66-second vertical (9:16) ad for TikTok, Reels and Shorts.",
       "cardHook": "Healthy breakfast. Zero complications.",
       "duration": "1:06",
-      "preview": "centrum-advance-p.mp4"
+      "preview": "multivitamin-breakfast-p.mp4"
     },
     {
-      "id": "viva-blend",
-      "brand": "Viva Blend",
-      "title": "Viva Blend UGC Ad",
+      "id": "breakfast-blend",
+      "brand": "",
+      "title": "Breakfast Blend UGC Ad",
       "category": "UGC-Style Ads",
       "aspect": "9:16",
       "featured": false,
       "video": {
         "type": "file",
-        "src": "viva-blend.mp4"
+        "src": "breakfast-blend.mp4"
       },
-      "thumbnail": "viva-blend.webp",
-      "summary": "A day-in-the-life UGC ad for Viva Blend, built around a rushed morning that still ends with breakfast.",
+      "thumbnail": "breakfast-blend.webp",
+      "summary": "A day-in-the-life UGC ad for a breakfast blend, built around a rushed morning that still ends with breakfast.",
       "audience": "Busy people who tend to skip breakfast",
       "objective": "",
       "concept": "",
@@ -1062,7 +1062,7 @@ window.PORTFOLIO = {
       "marquee": "Woke up late. Still made breakfast.",
       "cardHook": "Woke up late. Still made breakfast.",
       "duration": "0:30",
-      "preview": "viva-blend-p.mp4"
+      "preview": "breakfast-blend-p.mp4"
     },
     {
       "id": "real-estate",
@@ -1211,14 +1211,14 @@ window.PORTFOLIO = {
         "Produce short-form videos in Google Flow and CapCut with scene sequencing, music, dialogue or voiceover, and captions.",
         "Generate AI voiceovers and match delivery style to each campaign's tone and audience.",
         "Design social graphics and promotional posters in Canva with consistent branding and typography.",
-        "Create promotional content for NineOne Car Rental Services."
+        "Create promotional content for a local car rental company."
       ],
       skills: ["Google Flow", "CapCut", "Canva", "ChatGPT", "AI voiceovers", "Storyboarding"]
     },
     {
       dates: "Nov 2026",
       title: "AI Video Ad Creative (Paid Social)",
-      org: "Stepprs · 8-figure e-commerce brand",
+      org: "8-figure e-commerce brand",
       kind: "Creative",
       points: [
         "Produced AI video ads for TikTok, Instagram, Meta and Snapchat for an 8-figure DTC brand, delivering every brief as 4 hook variations for testing.",

@@ -31,30 +31,30 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 
 ## Projects
 
-### 1. Stepprs: 3, 2, 1 Reveal (4 Hook Variations)
+### 1. Insoles: 3, 2, 1 Reveal (4 Hook Variations)
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: A dropship-style countdown reveal. The orange glowing through a thin white towel teases the product before the pull.
-- Description: Four 11-second shareable reveal ads for Stepprs massage insoles. A towel or hi-vis vest hides the shoes, a voice counts down 3, 2, 1, and the bright orange insoles are pulled out from under it, then pressed and walked on. Each version speaks to a different customer.
+- Description: Four 11-second shareable reveal ads for a massage insole brand. A towel or hi-vis vest hides the shoes, a voice counts down 3, 2, 1, and the bright orange insoles are pulled out from under it, then pressed and walked on. Each version speaks to a different customer.
 - Hook: One relatable complaint on screen (“My feet are killing me after work”), then “Me:” and a spoken 3, 2, 1 countdown.
 - Audience: Shift workers in steel-toe boots, people with everyday foot pain, people with morning heel pain, and daily walkers
 - Objective: Get the ad shared: every version ends on a “send this to…” caption aimed at the viewer's friends or coworkers.
 - AI generation and production tools: Google Flow, Nano Banana, Gemini (voice), Claude Code, FFmpeg
-- Production: AI scenes from approved keyframes in Google Flow, with the real Stepprs heel logo and node layout checked frame by frame and corrected where the AI got it wrong. Orange step-glow rings on the walk-out.
+- Production: AI scenes from approved keyframes in Google Flow, with the real heel logo and node layout checked frame by frame and corrected where the AI got it wrong. Orange step-glow rings on the walk-out.
 - Editing: Cuts timed to the reference's beat, a caption swap from the complaint to the share line, countdown voiceover over the music bed, mixed to -14 LUFS.
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 4 vertical (9:16) ads, about 11 seconds each, for TikTok, Reels, Meta and Snapchat.
 - Format: 9:16, 0:11
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-321-steeltoe.mp4
-- Variant video — Steel toe (hook: My feet are killing me after work. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/stepprs-321-steeltoe.mp4
-- Variant video — Everyday pain (hook: My feet hurt every single day. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/stepprs-321-girlfriend.mp4
-- Variant video — Heel pain (hook: I hate waking up with heel pain. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/stepprs-321-heelpain.mp4
-- Variant video — Walker (hook: How do you walk 10k steps every day? Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/stepprs-321-walker.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-321-steeltoe.mp4
+- Variant video — Steel toe (hook: My feet are killing me after work. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/insoles-321-steeltoe.mp4
+- Variant video — Everyday pain (hook: My feet hurt every single day. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/insoles-321-girlfriend.mp4
+- Variant video — Heel pain (hook: I hate waking up with heel pain. Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/insoles-321-heelpain.mp4
+- Variant video — Walker (hook: How do you walk 10k steps every day? Me: 3, 2, 1…): https://angelyn-portfolio.vercel.app/insoles-321-walker.mp4
 
-### 2. Stepprs: Everyone with Plantar Fasciitis Needs This (4 Hook Variations)
+### 2. Insoles: Everyone with Plantar Fasciitis Needs This (4 Hook Variations)
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: Copy a proven reference ad's format and timing (one before/after cut at 6 seconds) and swap in four different hooks and characters.
 - Description: Four 10-second before-and-after ads. A different person in each version sits on the bed gripping a sore heel, the insole slides into their sneaker, and they walk toward the camera smiling.
@@ -67,15 +67,15 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 4 vertical (9:16) ads, 10 seconds each.
 - Format: 9:16, 0:10
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-everyx-v1.mp4
-- Variant video — Needs this (hook: Everyone with PLANTAR FASCIITIS needs this): https://angelyn-portfolio.vercel.app/stepprs-everyx-v1.mp4
-- Variant video — Nobody talks (hook: Nobody talks about THIS part of PLANTAR FASCIITIS): https://angelyn-portfolio.vercel.app/stepprs-everyx-v2.mp4
-- Variant video — Thank me later (hook: PLANTAR FASCIITIS sufferers… THANK ME LATER): https://angelyn-portfolio.vercel.app/stepprs-everyx-v3.mp4
-- Variant video — Every morning (hook: If your heels hurt EVERY morning, watch this): https://angelyn-portfolio.vercel.app/stepprs-everyx-v4.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-everyx-v1.mp4
+- Variant video — Needs this (hook: Everyone with PLANTAR FASCIITIS needs this): https://angelyn-portfolio.vercel.app/insoles-everyx-v1.mp4
+- Variant video — Nobody talks (hook: Nobody talks about THIS part of PLANTAR FASCIITIS): https://angelyn-portfolio.vercel.app/insoles-everyx-v2.mp4
+- Variant video — Thank me later (hook: PLANTAR FASCIITIS sufferers… THANK ME LATER): https://angelyn-portfolio.vercel.app/insoles-everyx-v3.mp4
+- Variant video — Every morning (hook: If your heels hurt EVERY morning, watch this): https://angelyn-portfolio.vercel.app/insoles-everyx-v4.mp4
 
-### 3. Stepprs: I'm NEVER… Again (4 Hook Variations)
+### 3. Insoles: I'm NEVER… Again (4 Hook Variations)
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: Two captions only: the dramatic “I'm NEVER…” complaint, then the payoff (“The insoles that changed my life”).
 - Description: Four 12-second comedy ads. A construction worker, a man getting out of bed, a warehouse worker and a store worker are fed up with their feet, then the insoles arrive and each one ends jumping for joy.
@@ -83,80 +83,80 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Audience: Steel-toe boot wearers, 12-hour shift workers and people with morning foot pain
 - Objective: Turn a dramatic, relatable complaint into a quick before-and-after that ends on the product.
 - AI generation and production tools: Google Flow, Claude Code, FFmpeg, Demucs (audio cleanup)
-- Production: AI characters in Google Flow, with real Stepprs footage for unboxing and product shots so the logo and nodes are always correct. Props and set dressing kept consistent shot to shot.
+- Production: AI characters in Google Flow, with real product footage for unboxing and product shots so the logo and nodes are always correct. Props and set dressing kept consistent shot to shot.
 - Editing: Cut times, caption style and audio copied from the brand's reference ad, unboxing sounds cleaned from the music track.
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 4 vertical (9:16) ads, 12.3 seconds each.
 - Format: 9:16, 0:12
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-neveragain-v1.mp4
-- Variant video — Steel-toe boots (hook: I'm NEVER wearing steel-toe boots again): https://angelyn-portfolio.vercel.app/stepprs-neveragain-v1.mp4
-- Variant video — Mornings (hook: I'm NEVER getting out of bed again): https://angelyn-portfolio.vercel.app/stepprs-neveragain-v2.mp4
-- Variant video — Concrete floors (hook: I'm DONE walking on concrete for 10 hours a day): https://angelyn-portfolio.vercel.app/stepprs-neveragain-v3.mp4
-- Variant video — Quit my job (hook: My feet are BEGGING me to quit my job): https://angelyn-portfolio.vercel.app/stepprs-neveragain-v4.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-neveragain-v1.mp4
+- Variant video — Steel-toe boots (hook: I'm NEVER wearing steel-toe boots again): https://angelyn-portfolio.vercel.app/insoles-neveragain-v1.mp4
+- Variant video — Mornings (hook: I'm NEVER getting out of bed again): https://angelyn-portfolio.vercel.app/insoles-neveragain-v2.mp4
+- Variant video — Concrete floors (hook: I'm DONE walking on concrete for 10 hours a day): https://angelyn-portfolio.vercel.app/insoles-neveragain-v3.mp4
+- Variant video — Quit my job (hook: My feet are BEGGING me to quit my job): https://angelyn-portfolio.vercel.app/insoles-neveragain-v4.mp4
 
-### 4. Stepprs: Black Friday Gift for Him (4 Hook Variations)
+### 4. Insoles: Black Friday Gift for Him (4 Hook Variations)
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: A gift-giver talking head: one hook line per version, the same proven body, and the offer at the end.
 - Description: Four 50-second Black Friday ads aimed at wives buying for their husbands. A woman in her kitchen holds up the insoles and explains why her husband needs them, with b-roll of him at work, benefit chips and an “up to 75% off” offer card.
 - Hook: “If your husband works on his feet all day…” as the top banner over the insoles in hand.
 - Audience: Women shopping for a husband who works on his feet
-- Objective: Sell Stepprs as the Black Friday gift for the hard worker in the family.
+- Objective: Sell the insoles as the Black Friday gift for the hard worker in the family.
 - AI generation and production tools: Google Flow, Gemini (voice), Claude Code, FFmpeg
 - Production: Kitchen scenes generated in Google Flow from six real product reference photos, so the heel logo and nodes came out right. Frozen frames at the end of AI clips found and cut automatically.
 - Editing: Word-by-word captions, a Black Friday banner, a b-roll picture-in-picture window, benefit chips and an offer card, all laid out above the Meta 4:5 safe line. Voiceover kept at natural speed, mixed to -14 LUFS.
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 4 vertical (9:16) ads, about 50 seconds each.
 - Format: 9:16, 0:50
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-solebrace-v1.mp4
-- Variant video — On his feet (hook: If your husband works on his feet all day…): https://angelyn-portfolio.vercel.app/stepprs-solebrace-v1.mp4
-- Variant video — Steel toe boots (hook: If your husband wears steel toe boots…): https://angelyn-portfolio.vercel.app/stepprs-solebrace-v2.mp4
-- Variant video — Works hard (hook: For the men who work hard for their families ❤️): https://angelyn-portfolio.vercel.app/stepprs-solebrace-v3.mp4
-- Variant video — Hard worker (hook: If your husband is a hard worker): https://angelyn-portfolio.vercel.app/stepprs-solebrace-v4.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-solebrace-v1.mp4
+- Variant video — On his feet (hook: If your husband works on his feet all day…): https://angelyn-portfolio.vercel.app/insoles-solebrace-v1.mp4
+- Variant video — Steel toe boots (hook: If your husband wears steel toe boots…): https://angelyn-portfolio.vercel.app/insoles-solebrace-v2.mp4
+- Variant video — Works hard (hook: For the men who work hard for their families ❤️): https://angelyn-portfolio.vercel.app/insoles-solebrace-v3.mp4
+- Variant video — Hard worker (hook: If your husband is a hard worker): https://angelyn-portfolio.vercel.app/insoles-solebrace-v4.mp4
 
-### 5. Stepprs: Doctor Ranks Insoles (Tier List)
+### 5. Insoles: Doctor Ranks Insoles (Tier List)
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: The tier-list format people already binge: the ranking builds curiosity, and every placement is a reason to believe.
-- Description: A 74-second expert-style ad. A doctor on camera ranks popular insoles from S to D tier, from custom orthotics and drugstore brands down to cheap marketplace pairs, and explains why Stepprs earns the top spot.
+- Description: A 74-second expert-style ad. A doctor on camera ranks popular insoles from S to D tier, from custom orthotics and drugstore brands down to cheap marketplace pairs, and explains why the advertised pair earns the top spot.
 - Hook: An expert talking head with an empty S–D tier board below him.
 - Audience: Problem-aware shoppers comparing insoles before they buy
 - Objective: Win the comparison: answer “why not just buy the cheap ones?” before the viewer asks.
 - AI generation and production tools: AI avatar, Claude Code, FFmpeg
 - Production: AI doctor presenter with product logos dropped into the tier board as he talks.
-- Editing: Word-by-word captions between the presenter and the animated tier board, product cut-ins when Stepprs lands.
+- Editing: Word-by-word captions between the presenter and the animated tier board, product cut-ins when the product lands.
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 74-second vertical (9:16) ad.
 - Format: 9:16, 1:14
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-doctor-tierlist.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-doctor-tierlist.mp4
 
-### 6. Stepprs: What I'm Getting My Whole Fam for Xmas
+### 6. Insoles: What I'm Getting My Whole Fam for Xmas
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: A “my Xmas list” checklist: each family member gets a quick scene showing why their feet hurt, then a five-pair reveal.
-- Description: An 86-second holiday UGC ad. A creator at her kitchen table walks through her Christmas list, ticking off Dad, Mum, her brother and Grandma, and shows why everyone is getting a pair of Stepprs this Black Friday.
+- Description: An 86-second holiday UGC ad. A creator at her kitchen table walks through her Christmas list, ticking off Dad, Mum, her brother and Grandma, and shows why everyone is getting a pair this Black Friday.
 - Hook: “What I'm getting my whole fam for Xmas” over a cozy creator talking to camera.
 - Audience: Holiday shoppers buying for the whole family
-- Objective: Make Stepprs the easy Black Friday gift for everyone on the list, and drive multi-pair orders.
+- Objective: Make the insoles the easy Black Friday gift for everyone on the list, and drive multi-pair orders.
 - AI generation and production tools: Google Flow, Whisper (transcript checks), Claude Code, FFmpeg
-- Production: AI family scenes in Google Flow (Dad in the warehouse, Mum in a corridor, Grandma at home) mixed with real Stepprs footage for every product moment. Heel logos tracked and fixed frame by frame where needed. Revised through a client feedback round.
+- Production: AI family scenes in Google Flow (Dad in the warehouse, Mum in a corridor, Grandma at home) mixed with real product footage for every product moment. Heel logos tracked and fixed frame by frame where needed. Revised through a client feedback round.
 - Editing: Animated checklist with ticks, word-by-word captions, a five-pairs reveal, a 90-day guarantee badge and a warm grade on the creator footage.
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 86-second vertical (9:16) ad, part of a 4-hook set.
 - Format: 9:16, 1:26
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-xmas-fam.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-xmas-fam.mp4
 
-### 7. Stepprs: Black Friday, Ends Midnight
+### 7. Insoles: Black Friday, Ends Midnight
 
-- Brand: Stepprs
+- Brand: Not named
 - Creative style: 8-Figure E-commerce
 - Concept: Most-aware urgency: no long story, just the offer, the proof and the deadline.
 - Description: A 49-second Black Friday urgency ad: fast product shots, a pinned “Up to 75% off, ends midnight” badge, massage-point close-ups and a real bundle-pricing card so the viewer knows exactly what to buy.
 - Hook: “UP TO 75% OFF! ENDS MIDNIGHT” from the first frame.
-- Audience: Warm shoppers who already know Stepprs and are waiting for a deal
+- Audience: Warm shoppers who already know the brand and are waiting for a deal
 - Objective: Turn Black Friday traffic into orders before the sale ends.
 - AI generation and production tools: Google Flow, Claude Code, FFmpeg
 - Production: AI and real product footage of the massage nodes and cushioning, with the brand's real pricing tiers on screen.
@@ -164,30 +164,30 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 49-second vertical (9:16) ad.
 - Format: 9:16, 0:49
-- Video URL: https://angelyn-portfolio.vercel.app/stepprs-bf-urgency.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/insoles-bf-urgency.mp4
 
-### 8. Klyr Skin Corrector Pro: The Bar Interview (Full VSL)
+### 8. Men's Skin Corrector: The Bar Interview (Full VSL)
 
-- Brand: Klyr
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: Man-on-the-street interview format: the viewer is the host's curiosity. The bar sets up the payoff, the morning-after visit gives the reveal, and the demo happens on camera.
-- Description: A 3-minute street-interview VSL for Klyr's men's skin corrector. A host with a mic finds the man at the bar who's had drinks sent to his table all night, follows him home the next morning, and gets him to show his secret: a tinted corrector that hides dark spots and under-eye bags with no shine, no chalkiness and no makeup look.
+- Description: A 3-minute street-interview VSL for a men's skin corrector. A host with a mic finds the man at the bar who's had drinks sent to his table all night, follows him home the next morning, and gets him to show his secret: a tinted corrector that hides dark spots and under-eye bags with no shine, no chalkiness and no makeup look.
 - Hook: This man has had four different… send drinks to his table in thirty minutes. Let's go find out why.
 - Audience: Men who want to look sharper without wearing makeup
-- Objective: Sell Klyr Skin Corrector Pro by turning a curious interview into a live demo, then closing on the Christmas sale, shade matching and a 30-day guarantee.
+- Objective: Sell the corrector by turning a curious interview into a live demo, then closing on the Christmas sale, shade matching and a 30-day guarantee.
 - AI generation and production tools: Not listed
-- Production: The same two AI characters, host and interviewee, kept consistent across a night bar scene, an apartment hallway, a bathroom demo and extreme skin close-ups, with the real Klyr bottle and site pages cut in.
+- Production: The same two AI characters, host and interviewee, kept consistent across a night bar scene, an apartment hallway, a bathroom demo and extreme skin close-ups, with the real bottle and site pages cut in.
 - Editing: Word-by-word captions with key words highlighted in yellow, close-up skin inserts for proof, product and offer screens for the close.
 - Deliverables: 1 vertical (9:16) VSL, 3:21.
 - Format: 9:16, 3:21
-- Video URL: https://angelyn-portfolio.vercel.app/klyr-man-interview.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/skin-corrector-interview.mp4
 
-### 9. Swarva Persimmon: Why It's Harder to Stay Clean After 60
+### 9. Body Care: Why It's Harder to Stay Clean After 60
 
-- Brand: Swarva
+- Brand: Not named
 - Creative style: AI Animation & Characters
 - Concept: Warm, Pixar-style 3D characters take the sting out of an awkward topic, then the camera dives into the skin to show the 2-nonenal molecule.
-- Description: A 36-second 3D-animated opener for Swarva Persimmon. It names a problem families notice but rarely say out loud, the 'old person smell', then explains the science behind it: after 60 the skin produces 2-nonenal, and everyday washing stops being enough.
+- Description: A 36-second 3D-animated opener for a persimmon body-care brand. It names a problem families notice but rarely say out loud, the 'old person smell', then explains the science behind it: after 60 the skin produces 2-nonenal, and everyday washing stops being enough.
 - Hook: Why it's harder to stay clean after 60.
 - Audience: People over 60 and the adult children who care for them
 - Objective: Make a sensitive problem easy to talk about and set up the product as the fix.
@@ -196,14 +196,14 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Word-by-word captions with key words in orange, a pinned headline card for the hook.
 - Deliverables: 1 vertical (9:16) ad, 0:36.
 - Format: 9:16, 0:36
-- Video URL: https://angelyn-portfolio.vercel.app/swarva-persimmon.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/body-care-after-60.mp4
 
-### 10. D.Graça Espumante do Douro Brut: An Unexpected Origin
+### 10. Sparkling Wine: An Unexpected Origin
 
-- Brand: D.Graça
+- Brand: Not named
 - Creative style: Product & DTC Ads
 - Concept: “An unexpected origin.” A candlelit evening in one warm world: cork, bubbles, a sip, a pour and a raised glass, then the hero bottle and the end card.
-- Description: A 20-second premium paid-social ad for D.Graça Brut, a traditional-method sparkling wine from Portugal's Douro. A cork releases, bubbles rise, she sips, and the real bottle, foil and label close the story in warm candlelight.
+- Description: A 20-second premium paid-social ad for a traditional-method sparkling wine from Portugal's Douro. A cork releases, bubbles rise, she sips, and the real bottle, foil and label close the story in warm candlelight.
 - Hook: A macro cork release, then bubbles and her lips on the wine at the rim: “An unexpected origin.”
 - Audience: Wine lovers who would not expect great sparkling wine from the Douro
 - Objective: Introduce a Douro sparkling wine with a premium, sensory feel and keep the real bottle exactly as it looks on the shelf.
@@ -213,14 +213,14 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
 - Deliverables: 20-second vertical (9:16) English ad, plus a textless version for localization.
 - Format: 9:16, 0:20
-- Video URL: https://angelyn-portfolio.vercel.app/dgraca-brut.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/sparkling-wine.mp4
 
-### 11. Sunster Self-Tanner: Grey to Golden (Danish)
+### 11. Self-Tanner: Grey to Golden (Danish)
 
-- Brand: Sunster
+- Brand: Not named
 - Creative style: Product & DTC Ads
 - Concept: A time-stamped night-to-morning story (22:00 to 07:00 to Day 5) that makes the result feel real and the routine feel easy.
-- Description: A Danish-language DTC ad for Sunster self-tanner that follows one night from winter-pale to golden: the 22:00 routine, the glow developing overnight, the 07:00 reveal, and a friend asking if she's been on vacation.
+- Description: A Danish-language DTC ad for a self-tanner that follows one night from winter-pale to golden: the 22:00 routine, the glow developing overnight, the 07:00 reveal, and a friend asking if she's been on vacation.
 - Hook: “Vinterbleg?” (Winter pale?) “Ingen sol før april… og jeg ligner et spøgelse.” (No sun until April… and I look like a ghost.)
 - Audience: Danish women who feel pale during the long, sunless winter
 - Objective: Show the full routine and believable results, then drive purchases of the self-tanning set.
@@ -229,27 +229,27 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Danish captions with highlighted keywords, step cards and a progress bar, a before/after split, and social proof on Day 5 (“Har du været på ferie?” – Have you been on vacation?). End card: “Danmarks bedste selvbruner”, Danish Beauty Award 2025 nominee, “Køb sættet nu” (Buy the set now), 45-day risk-free trial.
 - Deliverables: 30-second vertical (9:16) ad in Danish for TikTok, Reels and Shorts.
 - Format: 9:16, 0:30
-- Video URL: https://angelyn-portfolio.vercel.app/sunster-grey-to-golden.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/self-tanner-grey-to-golden.mp4
 
-### 12. Sunster Self-Tanner: Mousse Mascot (Danish)
+### 12. Self-Tanner: Mousse Mascot (Danish)
 
-- Brand: Sunster
+- Brand: Not named
 - Creative style: Product & DTC Ads
 - Concept: Problem-solution DTC ad with a lovable product mascot as the narrator, so the pain points feel playful instead of preachy.
-- Description: A Danish-language DTC ad starring an animated mousse mascot who calls out common self-tanner problems, then introduces Sunster Mousse as the fix, backed by ratings and a risk-free trial.
+- Description: A Danish-language DTC ad starring an animated mousse mascot who calls out common self-tanner problems, then introduces the mousse as the fix, backed by ratings and a risk-free trial.
 - Hook: “Når selvbruneren gør dig orange” (When the self-tanner turns you orange). The mascot gasps: “Åh nej… ikke igen.” (Oh no… not again.)
 - Audience: Danish women frustrated by streaky, orange self-tan results
-- Objective: Turn common self-tanner frustrations into a reason to try Sunster, and drive trial sign-ups.
+- Objective: Turn common self-tanner frustrations into a reason to try the mousse, and drive trial sign-ups.
 - AI generation and production tools: Not listed
 - Production: A 3D animated foam mascot combined with realistic product and skin shots: pain points (streaks, orange hands, the smell), the product reveal, application with a tanning mitt, and a before-and-after leg comparison.
-- Editing: Danish captions and animated checklist cards (✗ streaks, ✗ orange hands, ✗ the smell, then ✓ natural glow, ✓ no streaks, ✓ no orange), sparkle effects, and a star-rating social proof scene (4.6 stars, 1,100+ reviews, loved by 50,000+ Danish women). CTA: “Prøv risikofrit i 45 dage” (Try it risk-free for 45 days), sunster.dk.
+- Editing: Danish captions and animated checklist cards (✗ streaks, ✗ orange hands, ✗ the smell, then ✓ natural glow, ✓ no streaks, ✓ no orange), sparkle effects, and a star-rating social proof scene (4.6 stars, 1,100+ reviews, loved by 50,000+ Danish women). CTA: “Prøv risikofrit i 45 dage” (Try it risk-free for 45 days).
 - Deliverables: 32-second vertical (9:16) ad in Danish for TikTok, Reels and Shorts.
 - Format: 9:16, 0:32
-- Video URL: https://angelyn-portfolio.vercel.app/sunster-mascot.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/self-tanner-mascot.mp4
 
-### 13. CARRIE Handbag Commercial
+### 13. Handbag Commercial
 
-- Brand: CARRIE
+- Brand: Not named
 - Creative style: Product & DTC Ads
 - Description: A premium-looking AI commercial for a real fashion handbag, with consistent product appearance, deliberate pacing, captions and sound design.
 - Hook: Your outfit isn’t the problem… but something’s missing.
@@ -261,12 +261,12 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:26
 - Video URL: https://angelyn-portfolio.vercel.app/bag-ugc.mp4
 
-### 14. Facelove: Photo Quiz (AI Avatar Ad)
+### 14. Skincare: Photo Quiz (AI Avatar Ad)
 
-- Brand: Facelove
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: An engagement-bait photo quiz. A countdown over a side-by-side of two photos, then the presenter talks straight to camera: “I look BETTER right now than I did at 40. But 12 weeks ago, I didn’t.”
-- Description: A 30-second sample ad for Facelove led by a realistic AI avatar: a 60-year-old woman shows two photos of herself, one at 40 and one from last week, asks viewers to guess which is which, then tells the story of how her skin looked 12 weeks ago.
+- Description: A 30-second sample skincare ad led by a realistic AI avatar: a 60-year-old woman shows two photos of herself, one at 40 and one from last week, asks viewers to guess which is which, then tells the story of how her skin looked 12 weeks ago.
 - Hook: “One of these photos is me at 40. The other was taken last week. I’m 60 now. Can you guess which is which?” over a 5-4-3-2-1 countdown
 - Audience: Women 50 and over who are worried about wrinkles, fine lines and dark spots
 - Objective: Stop the scroll with an interactive guessing game, drive comments, and keep viewers watching until the reveal.
@@ -275,14 +275,14 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Word-by-word captions with key words in caps (BEFORE, BETTER), a countdown number overlay, and a shift from warm, bright present-day scenes to a cold, desaturated grade for the “12 weeks ago” story.
 - Deliverables: 30-second vertical (9:16) sample ad for TikTok, Reels and Shorts.
 - Format: 9:16, 0:29
-- Video URL: https://angelyn-portfolio.vercel.app/facelove-photo-quiz.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/skincare-photo-quiz.mp4
 
-### 15. Revela: Overheard in the Elevator (Trial Ad)
+### 15. Rosacea Cream: Overheard in the Elevator (Trial Ad)
 
-- Brand: Revela
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: Overheard gossip that turns into an honest conversation: the strangers' embarrassment flips to empathy once she speaks up.
-- Description: A 35-second story-led trial ad for Revela. In a Seoul office elevator, two women whisper in Korean about a foreigner's red cheeks, not knowing she understands every word. She turns around, explains it's rosacea, and admits she has just bought another cream.
+- Description: A 35-second story-led trial ad for a rosacea cream. In a Seoul office elevator, two women whisper in Korean about a foreigner's red cheeks, not knowing she understands every word. She turns around, explains it's rosacea, and admits she has just bought another cream.
 - Hook: “Look at her face. Is she sunburnt?” whispered behind her back in a crowded elevator
 - Audience: Women living with facial redness and rosacea
 - Objective: Hold attention with an awkward, relatable moment so the viewer feels the frustration before the product is introduced.
@@ -291,14 +291,14 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Subtitled dialogue throughout, with cuts between her face and the women's reactions as the conversation turns.
 - Deliverables: 35-second vertical (9:16) trial ad.
 - Format: 9:16, 0:35
-- Video URL: https://angelyn-portfolio.vercel.app/revela-rosacea-elevator.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/rosacea-elevator.mp4
 
-### 16. Facelove: Everlove Lash Fusing Mascara (Holiday Story Ad)
+### 16. Mascara: Holiday Story Ad
 
-- Brand: Facelove
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: A short Christmas-season story told like a TV drama: a stunned husband, a jealous wife, a cookie-plate visit to the neighbor, and a one-eye mascara test that settles it.
-- Description: A 45-second holiday mini-drama for Everlove lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.
+- Description: A 45-second holiday mini-drama for a lash fusing mascara: a husband can’t stop talking about the neighbor’s eyes, so his wife finally asks her secret, tries it on one eye, and wins the last word.
 - Hook: “Look at those eyes. The most beautiful eyes I’ve ever seen.” A husband stops dead on a snowy street while his wife watches, and the dog runs off with the leash.
 - Audience: Women 50 and over whose lashes have thinned with age
 - Objective: Pull viewers into a relatable neighborhood story, then make the product the turning point with a visible before-and-after on screen.
@@ -307,7 +307,7 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Dialogue-led cut with clean captions, a one-eye-done split moment for the before-and-after, and a branded end card: no sleeve, serum inside, comes off with warm water, up to 60% off and a 60-day guarantee.
 - Deliverables: 45-second vertical (9:16) ad for TikTok, Reels and Shorts.
 - Format: 9:16, 0:45
-- Video URL: https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/mascara-holiday.mp4
 
 ### 17. Clay-Style Pet Supplement VSL
 
@@ -338,9 +338,9 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Format: 9:16, 1:00
 - Video URL: https://angelyn-portfolio.vercel.app/cozy-clouds.mp4
 
-### 19. UHP Wellness AI Video Sample
+### 19. Wellness AI Video Sample
 
-- Brand: UHP Wellness
+- Brand: Not named
 - Creative style: Product & DTC Ads
 - Description: A wellness commercial sample produced against a potential client's brief and submitted.
 - Hook: Your business has a system. What about your health?
@@ -349,7 +349,7 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - AI generation and production tools: Not listed
 - Deliverables: Submitted video sample for a potential client.
 - Format: 9:16, 0:32
-- Video URL: https://angelyn-portfolio.vercel.app/uhp-sample.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/wellness-sample.mp4
 
 ### 20. Creatine Animation: Your Muscles Have a Secret Battery
 
@@ -365,12 +365,12 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:42
 - Video URL: https://angelyn-portfolio.vercel.app/creatine-explainer.mp4
 
-### 21. Shiesty Zip: The Anti-Social Hoodie (UGC POV Ad)
+### 21. Hoodie: The Anti-Social Hoodie (UGC POV Ad)
 
-- Brand: Shiesty Zip
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: A native POV trend format: one model on a foggy, neon-lit city street at night zips the hoodie up over his face, then pulls the hood on.
-- Description: A 9-second TikTok-style POV sample ad for the Shiesty Zip hoodie, a full-zip hoodie that zips all the way up over the face.
+- Description: A 9-second TikTok-style POV sample ad for a hoodie, a full-zip hoodie that zips all the way up over the face.
 - Hook: “POV: the anti-social hoodie”
 - Audience: Young streetwear buyers on TikTok and Instagram
 - Objective: Show the product’s one standout feature in a few seconds and push viewers to the link in bio.
@@ -379,30 +379,30 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Editing: Native TikTok-style caption, a switch to “link in bio ❄️” for the call to action, and music timed to the zip-up.
 - Deliverables: 9-second vertical (9:16) sample ad for TikTok and Reels.
 - Format: 9:16, 0:09
-- Video URL: https://angelyn-portfolio.vercel.app/shiesty-zip-hoodie.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/antisocial-hoodie.mp4
 
-### 22. NineOne Car Rental: Christmas Homecoming
+### 22. Car Rental: Christmas Homecoming
 
-- Brand: NineOne Car Rental Services
+- Brand: Not named
 - Creative style: Client Work
-- Description: A Christmas campaign for NineOne Car Rental Services about making the trip home for the holidays.
+- Description: A Christmas campaign for a car rental company about making the trip home for the holidays.
 - Hook: This Christmas, make your way home.
 - Audience: Families traveling home for the holidays
 - Objective: Promote the fleet and rental availability.
 - AI generation and production tools: Not listed
 - Format: 9:16, 0:53
-- Video URL: https://angelyn-portfolio.vercel.app/nineone.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/car-rental.mp4
 
-### 23. NineOne Car Rental: OFW Airport Pickup
+### 23. Car Rental: OFW Airport Pickup
 
-- Brand: NineOne Car Rental Services
+- Brand: Not named
 - Creative style: Client Work
 - Description: A Taglish airport-homecoming ad for OFWs arriving in the Philippines who need a ride home.
 - Hook: Ready na umuwi sa Pinas? May ride ka na ba? (Ready to come home? Got a ride yet?)
 - Audience: Overseas Filipino Workers (OFWs) and their families
 - AI generation and production tools: Not listed
 - Format: 9:16, 0:28
-- Video URL: https://angelyn-portfolio.vercel.app/nineone-ofw.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/car-rental-ofw.mp4
 
 ### 24. Your Brain at 11:47 PM
 
@@ -451,32 +451,32 @@ Portfolio of 32 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:40
 - Video URL: https://angelyn-portfolio.vercel.app/ugc-skincare.mp4
 
-### 28. Centrum Advance: Healthy Breakfast, Zero Complications
+### 28. Multivitamin: Healthy Breakfast, Zero Complications
 
-- Brand: Centrum
+- Brand: Not named
 - Creative style: UGC-Style Ads
 - Concept: Value first, product second: a quick breakfast recipe earns attention before the multivitamin appears.
-- Description: A talking-head wellness ad that opens with an easy banana-berry smoothie recipe, then introduces Centrum Advance multivitamins as the way to cover the nutritional gaps one breakfast can't.
+- Description: A talking-head wellness ad that opens with an easy banana-berry smoothie recipe, then introduces a multivitamin as the way to cover the nutritional gaps one breakfast can't.
 - Hook: Healthy breakfast. Zero complications. “Here's something interesting. A healthy breakfast doesn't have to be complicated.”
 - Audience: Health-conscious adults looking for a simple daily routine
 - Objective: Build trust with a useful tip first, then introduce the product as a natural next step.
 - AI generation and production tools: Not listed
-- Production: An AI talking-head presenter, a recipe demo with ingredient labels (banana, berries, plain yogurt, milk), blending and pouring shots, and product hero shots of Centrum Advance.
+- Production: An AI talking-head presenter, a recipe demo with ingredient labels (banana, berries, plain yogurt, milk), blending and pouring shots, and product hero shots of the multivitamin.
 - Editing: Word-by-word captions with highlighted keywords, animated on-screen titles (“Vitamins + Protein + Calcium”, “Variety Matters”), and an end card: “Your daily routine, made simple.”
 - Deliverables: 66-second vertical (9:16) ad for TikTok, Reels and Shorts.
 - Format: 9:16, 1:06
-- Video URL: https://angelyn-portfolio.vercel.app/centrum-advance.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/multivitamin-breakfast.mp4
 
-### 29. Viva Blend UGC Ad
+### 29. Breakfast Blend UGC Ad
 
-- Brand: Viva Blend
+- Brand: Not named
 - Creative style: UGC-Style Ads
-- Description: A day-in-the-life UGC ad for Viva Blend, built around a rushed morning that still ends with breakfast.
+- Description: A day-in-the-life UGC ad for a breakfast blend, built around a rushed morning that still ends with breakfast.
 - Hook: Woke up late. Still made breakfast.
 - Audience: Busy people who tend to skip breakfast
 - AI generation and production tools: Not listed
 - Format: 9:16, 0:30
-- Video URL: https://angelyn-portfolio.vercel.app/viva-blend.mp4
+- Video URL: https://angelyn-portfolio.vercel.app/breakfast-blend.mp4
 
 ### 30. Real Estate Ad
 

@@ -29,16 +29,15 @@
   var reelIds = D.heroReel || P.slice(0, 12).map(function (p) { return p.id; });
   var reel = $("reel");
   if (reel) {
-    var cols = [[], [], []];
-    reelIds.forEach(function (id, i) { if (byId[id]) cols[i % 3].push(byId[id]); });
+    var N = 5, cols = [];
+    for (var k = 0; k < N; k++) cols.push([]);
+    reelIds.forEach(function (id, i) { if (byId[id]) cols[i % N].push(byId[id]); });
     reel.innerHTML = cols.map(function (col, c) {
       var items = col.concat(col).map(function (p, i) {
         var dup = i >= col.length;
-        return '<button class="reel-item" type="button" data-id="' + p.id + '"' + (dup ? ' aria-hidden="true" tabindex="-1"' : "") +
-          ' aria-label="Watch ' + esc(name(p)) + '">' +
-          '<video muted loop playsinline preload="none" poster="' + esc(p.thumbnail) + '" data-src="' + esc(p.preview) + '"></video></button>';
+        return '<div class="reel-item"><video muted loop playsinline preload="none" poster="' + esc(p.thumbnail) + '" data-src="' + esc(p.preview) + '"></video></div>';
       }).join("");
-      return '<div class="reel-col reel-col-' + c + '"><div class="reel-track">' + items + "</div></div>";
+      return '<div class="reel-col reel-col-' + (c % 3) + '"><div class="reel-track">' + items + "</div></div>";
     }).join("");
     if (!reduce) {
       reel.querySelectorAll("video").forEach(function (v) { v.src = v.dataset.src; v.play().catch(function () {}); });
@@ -47,10 +46,48 @@
     }
   }
 
-  /* ---------- Brands ---------- */
-  var seen = {}, brands = [];
-  P.forEach(function (p) { var b = brand(p); if (b && !seen[b]) { seen[b] = 1; brands.push(b); } });
-  if ($("brands")) $("brands").innerHTML = "<span>Ads for</span> " + brands.map(esc).join('<span class="sep" aria-hidden="true"></span>');
+  /* ---------- Size the hero words so "scrolling." fills the width ---------- */
+  var knocks = document.querySelectorAll(".knock-type");
+  function fit() {
+    if (!knocks.length) return;
+    var h = knocks[0], line = h.querySelectorAll("span")[1];
+    var cs = getComputedStyle(h), avail = h.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    knocks.forEach(function (k) { k.style.fontSize = "100px"; });
+    var r = document.createRange(); r.selectNodeContents(line);
+    var w = r.getBoundingClientRect().width;
+    var size = Math.floor(100 * avail / w * 0.995) + "px";
+    knocks.forEach(function (k) { k.style.fontSize = size; });
+  }
+  fit();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  var ft; window.addEventListener("resize", function () { clearTimeout(ft); ft = setTimeout(fit, 120); });
+
+  /* ---------- Hook band: the opening lines of the ads, scrolling ---------- */
+  var band = $("hookband");
+  if (band && D.hookWall) {
+    var line = D.hookWall.map(function (h) {
+      return '<button type="button" data-id="' + h.id + '">' + esc(h.hook) + "</button>";
+    }).join('<span class="star" aria-hidden="true"></span>');
+    band.innerHTML = '<div class="hb-run">' + line + '<span class="star" aria-hidden="true"></span></div>' +
+      '<div class="hb-run" aria-hidden="true">' + line.replace(/<button /g, '<button tabindex="-1" ') + '<span class="star" aria-hidden="true"></span></div>';
+    if (reduce) band.classList.add("still");
+  }
+
+  /* ---------- Count-up on the big result ---------- */
+  var cnt = document.querySelector(".count");
+  if (cnt && !reduce && "IntersectionObserver" in window) {
+    var to = parseFloat(cnt.dataset.to), dec = +cnt.dataset.dec || 0, done = false;
+    cnt.textContent = (0).toFixed(dec);
+    new IntersectionObserver(function (es, ob) {
+      if (!es[0].isIntersecting || done) return; done = true; ob.disconnect();
+      var t0 = performance.now(), dur = 1400;
+      (function tick(t) {
+        var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        cnt.textContent = (to * e).toFixed(dec);
+        if (k < 1) requestAnimationFrame(tick);
+      })(t0);
+    }, { threshold: 0.5 }).observe(cnt);
+  }
 
   /* ---------- Work grid ---------- */
   var grid = $("grid"), more = $("more"), filters = $("filters");
@@ -111,7 +148,7 @@
   function open(id) {
     var p = byId[id]; if (!p) return;
     lastFocus = document.activeElement;
-    $("player-brand").textContent = [brand(p), p.duration].filter(Boolean).join(", ");
+    $("player-brand").textContent = [p.category, p.duration].filter(Boolean).join(", ");
     $("player-title").textContent = p.title;
     $("player-summary").textContent = p.summary || "";
     $("player-details").innerHTML = LABELS.filter(function (l) { return has(p[l[0]]); }).map(function (l) {
@@ -152,7 +189,7 @@
       }).join("") + "</ul></figure>";
     }).join("");
   }
-  var sole = byId["stepprs-solebrace"];
+  var sole = byId["insoles-solebrace"];
   if ($("hooks") && sole && sole.variants) {
     $("hooks").innerHTML = sole.variants.map(function (v, i) {
       var hookSrc = v.src.replace(/\.mp4$/, "-hook.mp4");
