@@ -18,7 +18,7 @@
 
   /* ---------- Nav: switch to the light bar once the hero is passed ---------- */
   var nav = $("nav");
-  var hero = document.querySelector(".hero");
+  var hero = document.querySelector(".story");
   if ("IntersectionObserver" in window && hero) {
     new IntersectionObserver(function (e) {
       nav.classList.toggle("solid", !e[0].isIntersecting);
