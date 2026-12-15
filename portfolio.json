@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://angelyn-portfolio.vercel.app/data.js",
-  "generatedAt": "2026-12-07T03:14:06.362Z",
+  "generatedAt": "2026-12-15T04:13:52.845Z",
   "creator": {
     "name": "Angelyn Serpa Juan",
     "title": "AI Video Creator & Graphic Designer",
@@ -119,7 +119,7 @@
       ]
     }
   ],
-  "projectCount": 30,
+  "projectCount": 31,
   "projects": [
     {
       "id": "stepprs-321-reveal",
@@ -642,6 +642,40 @@
       "duration": "0:45",
       "videoUrl": "https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.mp4",
       "thumbnailUrl": "https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.webp",
+      "variants": [],
+      "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
+    },
+    {
+      "id": "klyr-maninterview-vsl",
+      "title": "Klyr Men: Skin Corrector Pro (Man Interview VSL)",
+      "brand": "Klyr Men",
+      "creativeStyle": "UGC-Style Ads",
+      "concept": "A street-interview format that plays like a short drama: the bar, the morning-after reveal, the failed concealer story, the bathroom demo and the final call to action.",
+      "description": "A 3-minute-20 long-form VSL for Klyr Men's Skin Corrector Pro. An interviewer spots a 54-year-old getting all the attention at a bar, then visits him at home the next morning to find out his secret.",
+      "hook": "“This man has had four different gorgeous women send drinks to his table in thirty minutes. Let's go find out what he knows that we don't.”",
+      "audience": "Men who want to cover dark circles and dark spots without looking like they wear makeup",
+      "objective": "Hold attention with a story long enough to handle the “isn't that makeup?” objection, then show the product working and send viewers to the site.",
+      "aiGenerationTools": [
+        "Google Flow",
+        "Claude Code",
+        "FFmpeg"
+      ],
+      "production": "Two consistent AI characters with spoken dialogue across a bar, an apartment and a bathroom demo, with product close-ups and phone-screen moments.",
+      "editing": "Dialogue-led cut with pauses trimmed and punch-ins for pace, highlighted keyword captions, colour matched from shot to shot, and music and sound effects mixed under the voices.",
+      "claudeCodeWorkflow": {
+        "stage": "Automate the build",
+        "description": "Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.",
+        "outputs": [
+          "4 hook variations",
+          "Frame-checked clips",
+          "Platform-ready exports"
+        ]
+      },
+      "deliverables": "Full 3:20 vertical (9:16) VSL plus a 2-minute cut, each with 3 hook versions.",
+      "aspectRatio": "9:16",
+      "duration": "3:20",
+      "videoUrl": "https://angelyn-portfolio.vercel.app/klyr-maninterview-vsl.mp4",
+      "thumbnailUrl": "https://angelyn-portfolio.vercel.app/klyr-maninterview-vsl.webp",
       "variants": [],
       "pageUrl": "https://angelyn-portfolio.vercel.app/#work"
     },

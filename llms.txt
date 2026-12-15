@@ -2,7 +2,7 @@
 
 > I create cinematic AI videos, product commercials, and scroll-stopping ad creatives using AI-powered production workflows.
 
-Portfolio of 30 AI video projects. Every project below links to its direct video file. Structured version: https://angelyn-portfolio.vercel.app/portfolio.json
+Portfolio of 31 AI video projects. Every project below links to its direct video file. Structured version: https://angelyn-portfolio.vercel.app/portfolio.json
 
 ## Contact
 
@@ -277,7 +277,24 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:45
 - Video URL: https://angelyn-portfolio.vercel.app/facelove-everlove-mascara.mp4
 
-### 15. Clay-Style Pet Supplement VSL
+### 15. Klyr Men: Skin Corrector Pro (Man Interview VSL)
+
+- Brand: Klyr Men
+- Creative style: UGC-Style Ads
+- Concept: A street-interview format that plays like a short drama: the bar, the morning-after reveal, the failed concealer story, the bathroom demo and the final call to action.
+- Description: A 3-minute-20 long-form VSL for Klyr Men's Skin Corrector Pro. An interviewer spots a 54-year-old getting all the attention at a bar, then visits him at home the next morning to find out his secret.
+- Hook: “This man has had four different gorgeous women send drinks to his table in thirty minutes. Let's go find out what he knows that we don't.”
+- Audience: Men who want to cover dark circles and dark spots without looking like they wear makeup
+- Objective: Hold attention with a story long enough to handle the “isn't that makeup?” objection, then show the product working and send viewers to the site.
+- AI generation and production tools: Google Flow, Claude Code, FFmpeg
+- Production: Two consistent AI characters with spoken dialogue across a bar, an apartment and a bathroom demo, with product close-ups and phone-screen moments.
+- Editing: Dialogue-led cut with pauses trimmed and punch-ins for pace, highlighted keyword captions, colour matched from shot to shot, and music and sound effects mixed under the voices.
+- Claude Code editing and automation workflow: Claude Code writes and runs my build scripts: it cuts every hook variation from one edit list, checks AI clips frame by frame for glitches and wrong logos, lays in captions and graphics, and mixes the audio to -14 LUFS.
+- Deliverables: Full 3:20 vertical (9:16) VSL plus a 2-minute cut, each with 3 hook versions.
+- Format: 9:16, 3:20
+- Video URL: https://angelyn-portfolio.vercel.app/klyr-maninterview-vsl.mp4
+
+### 16. Clay-Style Pet Supplement VSL
 
 - Brand: Not named
 - Creative style: Product & DTC Ads
@@ -293,7 +310,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:59
 - Video URL: https://angelyn-portfolio.vercel.app/clay-cartoon.mp4
 
-### 16. Cozy Cloud: A Little Cup of Comfort
+### 17. Cozy Cloud: A Little Cup of Comfort
 
 - Brand: Not named
 - Creative style: AI Animation & Characters
@@ -306,7 +323,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 1:00
 - Video URL: https://angelyn-portfolio.vercel.app/cozy-clouds.mp4
 
-### 17. UHP Wellness AI Video Sample
+### 18. UHP Wellness AI Video Sample
 
 - Brand: UHP Wellness
 - Creative style: Product & DTC Ads
@@ -319,7 +336,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:32
 - Video URL: https://angelyn-portfolio.vercel.app/uhp-sample.mp4
 
-### 18. Creatine Animation: Your Muscles Have a Secret Battery
+### 19. Creatine Animation: Your Muscles Have a Secret Battery
 
 - Brand: Not named
 - Creative style: Product & DTC Ads
@@ -333,7 +350,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:42
 - Video URL: https://angelyn-portfolio.vercel.app/creatine-explainer.mp4
 
-### 19. Shiesty Zip: The Anti-Social Hoodie (UGC POV Ad)
+### 20. Shiesty Zip: The Anti-Social Hoodie (UGC POV Ad)
 
 - Brand: Shiesty Zip
 - Creative style: UGC-Style Ads
@@ -349,7 +366,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:09
 - Video URL: https://angelyn-portfolio.vercel.app/shiesty-zip-hoodie.mp4
 
-### 20. NineOne Car Rental: Christmas Homecoming
+### 21. NineOne Car Rental: Christmas Homecoming
 
 - Brand: NineOne Car Rental Services
 - Creative style: Client Work
@@ -361,7 +378,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:53
 - Video URL: https://angelyn-portfolio.vercel.app/nineone.mp4
 
-### 21. NineOne Car Rental: OFW Airport Pickup
+### 22. NineOne Car Rental: OFW Airport Pickup
 
 - Brand: NineOne Car Rental Services
 - Creative style: Client Work
@@ -372,7 +389,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:28
 - Video URL: https://angelyn-portfolio.vercel.app/nineone-ofw.mp4
 
-### 22. Your Brain at 11:47 PM
+### 23. Your Brain at 11:47 PM
 
 - Brand: Not named
 - Creative style: Product & DTC Ads
@@ -384,7 +401,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:36
 - Video URL: https://angelyn-portfolio.vercel.app/dtc-supplement-vsl.mp4
 
-### 23. Christmas T-Shirt Ad
+### 24. Christmas T-Shirt Ad
 
 - Brand: Not named
 - Creative style: Product & DTC Ads
@@ -396,7 +413,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:29
 - Video URL: https://angelyn-portfolio.vercel.app/dtc-ad.mp4
 
-### 24. Destination Wedding Ad (Multilingual)
+### 25. Destination Wedding Ad (Multilingual)
 
 - Brand: Not named
 - Creative style: Product & DTC Ads
@@ -407,7 +424,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:29
 - Video URL: https://angelyn-portfolio.vercel.app/wedding-multilanguage.mp4
 
-### 25. Skincare UGC Ad
+### 26. Skincare UGC Ad
 
 - Brand: Not named
 - Creative style: UGC-Style Ads
@@ -419,7 +436,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:40
 - Video URL: https://angelyn-portfolio.vercel.app/ugc-skincare.mp4
 
-### 26. Centrum Advance: Healthy Breakfast, Zero Complications
+### 27. Centrum Advance: Healthy Breakfast, Zero Complications
 
 - Brand: Centrum
 - Creative style: UGC-Style Ads
@@ -435,7 +452,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 1:06
 - Video URL: https://angelyn-portfolio.vercel.app/centrum-advance.mp4
 
-### 27. Viva Blend UGC Ad
+### 28. Viva Blend UGC Ad
 
 - Brand: Viva Blend
 - Creative style: UGC-Style Ads
@@ -446,7 +463,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:30
 - Video URL: https://angelyn-portfolio.vercel.app/viva-blend.mp4
 
-### 28. Real Estate Ad
+### 29. Real Estate Ad
 
 - Brand: Not named
 - Creative style: Real Estate
@@ -458,7 +475,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:20
 - Video URL: https://angelyn-portfolio.vercel.app/real-estate.mp4
 
-### 29. Talking Babies
+### 30. Talking Babies
 
 - Brand: Not named
 - Creative style: AI Animation & Characters
@@ -468,7 +485,7 @@ Portfolio of 30 AI video projects. Every project below links to its direct video
 - Format: 9:16, 0:45
 - Video URL: https://angelyn-portfolio.vercel.app/talking-babies.mp4
 
-### 30. Oopsie, Episode 2: Nursery Rhymes
+### 31. Oopsie, Episode 2: Nursery Rhymes
 
 - Brand: Not named
 - Creative style: AI Animation & Characters

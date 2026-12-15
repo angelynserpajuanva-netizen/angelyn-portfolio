@@ -630,6 +630,36 @@ window.PORTFOLIO = {
       "duration": "0:45"
     },
     {
+      "id": "klyr-maninterview-vsl",
+      "brand": "Klyr Men",
+      "title": "Klyr Men: Skin Corrector Pro (Man Interview VSL)",
+      "shortTitle": "Klyr Men: Man Interview VSL",
+      "category": "UGC-Style Ads",
+      "aspect": "9:16",
+      "featured": false,
+      "video": {
+        "type": "file",
+        "src": "klyr-maninterview-vsl.mp4"
+      },
+      "thumbnail": "klyr-maninterview-vsl.webp",
+      "preview": "klyr-maninterview-vsl-p.mp4",
+      "summary": "A 3-minute-20 long-form VSL for Klyr Men's Skin Corrector Pro. An interviewer spots a 54-year-old getting all the attention at a bar, then visits him at home the next morning to find out his secret.",
+      "audience": "Men who want to cover dark circles and dark spots without looking like they wear makeup",
+      "objective": "Hold attention with a story long enough to handle the “isn't that makeup?” objection, then show the product working and send viewers to the site.",
+      "concept": "A street-interview format that plays like a short drama: the bar, the morning-after reveal, the failed concealer story, the bathroom demo and the final call to action.",
+      "hook": "“This man has had four different gorgeous women send drinks to his table in thirty minutes. Let's go find out what he knows that we don't.”",
+      "production": "Two consistent AI characters with spoken dialogue across a bar, an apartment and a bathroom demo, with product close-ups and phone-screen moments.",
+      "tools": [
+        "Google Flow",
+        "Claude Code",
+        "FFmpeg"
+      ],
+      "editing": "Dialogue-led cut with pauses trimmed and punch-ins for pace, highlighted keyword captions, colour matched from shot to shot, and music and sound effects mixed under the voices.",
+      "deliverables": "Full 3:20 vertical (9:16) VSL plus a 2-minute cut, each with 3 hook versions.",
+      "cardHook": "Let's go find out what he knows that we don't.",
+      "duration": "3:20"
+    },
+    {
       "id": "clay-cartoon",
       "brand": "",
       "title": "Clay-Style Pet Supplement VSL",
