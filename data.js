@@ -21,7 +21,7 @@ window.PORTFOLIO = {
     shortName: "Angelyn",
     title: "AI Video Creator & Graphic Designer",
     location: "Nueva Ecija, Philippines",
-    availability: "Part-time · Flexible across EST/PST, GMT and AEST",
+    availability: "Full-time · Flexible across EST/PST, GMT and AEST",
     headline: ["AI-Powered Visuals.", "Built to Make Brands Stand Out."],
     intro: "I create cinematic AI videos, product commercials, and scroll-stopping ad creatives using AI-powered production workflows."
   },
