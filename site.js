@@ -390,16 +390,13 @@
     /* Winning ads: shown above the dashboard */
     var W = R.winners, wb = $("#winners");
     if (W && wb && has(W.ads)) {
-      var usd = function (v) { return "$" + (+v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
       wb.innerHTML = '<header class="w-head"><h3 class="w-title">' + esc(W.title) + '</h3><p class="sec-sub">' + esc(W.lead) + "</p></header>" +
         '<dl class="w-totals">' + (W.totals || []).map(function (t) { return "<div><dd>" + esc(t.b) + "</dd><dt>" + esc(t.t) + "</dt></div>"; }).join("") + "</dl>" +
         '<div class="w-ads">' + W.ads.map(function (x) {
-          var sp = (x.spend / x.sales * 100).toFixed(1);
           return '<article class="w-ad' + (x.video ? " has-video" : "") + '">' +
             (x.video ? '<video class="w-video" controls playsinline preload="none" controlslist="nodownload" poster="' + esc(x.poster) + '" src="' + esc(x.video) + '" aria-label="' + esc(x.name) + '"></video>' : "") +
             '<div class="w-copy"><p class="w-tag">' + esc(x.tag) + '</p><p class="w-roas"><b>' + esc(x.roas) + "</b><span>ROAS</span></p>" +
             '<h4 class="w-hook">“' + esc(x.hook) + '”</h4><p class="w-name">' + esc(x.name) + "</p>" +
-            '<div class="w-bars"><p><span>Ad spend</span><i style="--w:' + sp + '%"></i><b>' + usd(x.spend) + '</b></p><p class="ret"><span>Sales</span><i style="--w:100%"></i><b>' + usd(x.sales) + "</b></p></div>" +
             '<ul class="w-stats">' + x.stats.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
             '<p class="w-why">' + esc(x.why) + "</p></div></article>";
         }).join("") + "</div>" +

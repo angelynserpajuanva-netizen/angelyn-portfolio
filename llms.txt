@@ -23,11 +23,11 @@ Portfolio of 31 AI video projects. Every project below links to its direct video
 
 I now work as an AI video ad strategist for an equestrian e-commerce brand. I find the angle, write the hook and make the ad, then read the numbers and build the next one. These are the best of the 24 ads I launched there in December 2026.
 
-- Horse-drying towel · how-to demo (hook: Why horse owners do this before the blanket): 3.05× ROAS, $340.45 ad spend, $1038.71 sales, 6 orders, 17 add-to-carts, 58.75% hook rate, 3.34% CTR, $1.45 per click
-- Solar trough bubbler · claymation (hook: Still breaking trough ice every morning?): 5.20× ROAS, $92.75 ad spend, $482.15 sales, 2 orders, 32.14% hook rate, 1.79% CTR, First day live
+- Horse-drying towel · how-to demo (hook: Why horse owners do this before the blanket): 3.05× ROAS, 58.75% hook rate, 3.34% CTR
+- Solar trough bubbler · claymation (hook: Still breaking trough ice every morning?): 5.20× ROAS, 32.14% hook rate, 1.79% CTR, First day live
 - Best ROAS overall: 10.97× on a Black Friday ad for an 8-figure e-commerce brand
 
-Meta Ads, 21–31 December 2026, as of 31 December. Early test budgets, so order counts are small. Client name withheld.
+Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests. Client name withheld.
 
 ## Production workflow
 

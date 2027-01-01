@@ -1392,11 +1392,6 @@ body::after { display: none; }
 .w-roas span { font-size: 1.125rem; color: var(--muted); }
 .w-hook { margin: 0 0 6px; font: 600 1.25rem/1.35 var(--f-body, inherit); text-transform: none; letter-spacing: 0; }
 .w-name { margin: 0 0 20px; color: var(--muted); }
-.w-bars { display: grid; gap: 10px; margin: 0 0 20px; }
-.w-bars p { display: grid; grid-template-columns: 76px minmax(0, 1fr) 92px; align-items: center; gap: 12px; margin: 0; font-size: .9375rem; }
-.w-bars i { display: block; height: 14px; width: var(--w); border-radius: 4px; background: rgba(255,255,255,.35); }
-.w-bars .ret i { background: var(--accent); }
-.w-bars b { text-align: right; font-variant-numeric: tabular-nums; }
 .w-stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
 .w-stats li { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.18); font-size: .875rem; }
 .w-why { margin: 0; color: var(--muted); }

@@ -35,7 +35,7 @@ window.PORTFOLIO = {
     rollLead: "I make the one they",
     words: ["stop for.", "remember.", "click.", "buy from."],
     intro: "I'm Angelyn. I make short-form ads that stop your customer in the first 3 seconds and carry them all the way to your product.",
-    proof: [{ b: "10.97×", t: "best ROAS" }, { b: "$1,520", t: "sales from my 2 top December ads" }, { b: "3.5×", t: "return on their $433 spend" }]
+    proof: [{ b: "10.97×", t: "best ROAS" }, { b: "5.20×", t: "best ROAS in December" }, "Ads for an 8-figure e-commerce brand"]
   },
 
   /* Results panel: real Meta Ads numbers. Each stat links to the ad that earned it.
@@ -47,19 +47,19 @@ window.PORTFOLIO = {
       title: "My latest winning ads",
       lead: "I now work as an AI video ad strategist for an equestrian e-commerce brand. I find the angle, write the hook and make the ad, then read the numbers and build the next one. These are the best of the 24 ads I launched there in December 2026.",
       totals: [
-        { b: "$1,520.86", t: "sales from 2 ads" }, { b: "$433.20", t: "ad spend behind them" },
-        { b: "3.51×", t: "combined ROAS" }, { b: "8", t: "orders" }
+        { b: "5.20×", t: "best ROAS of the month" }, { b: "3.51×", t: "combined ROAS, top 2 ads" },
+        { b: "60.37%", t: "best hook rate" }, { b: "4.57%", t: "best click-through rate" }
       ],
       ads: [
-        { tag: "Top seller", roas: "3.05×", name: "Horse-drying towel · how-to demo", hook: "Why horse owners do this before the blanket",
-          spend: 340.45, sales: 1038.71, stats: ["6 orders", "17 add-to-carts", "58.75% hook rate", "3.34% CTR", "$1.45 per click"],
+        { tag: "Steady winner · 5 days live", roas: "3.05×", name: "Horse-drying towel · how-to demo", hook: "Why horse owners do this before the blanket",
+          stats: ["58.75% hook rate", "3.34% CTR"],
           why: "It answers a question owners already ask every winter, and the towel is pulling water out of the coat in the first frame.", video: "", poster: "" },
         { tag: "Highest ROAS of the month", roas: "5.20×", name: "Solar trough bubbler · claymation", hook: "Still breaking trough ice every morning?",
-          spend: 92.75, sales: 482.15, stats: ["2 orders", "32.14% hook rate", "1.79% CTR", "First day live"],
+          stats: ["32.14% hook rate", "1.79% CTR", "First day live"],
           why: "A clay split screen shows the chore on one side and the easy morning on the other, so the benefit is clear at a glance.", video: "", poster: "" }
       ],
-      also: { b: "60.37% hook rate · 4.57% CTR", t: "My strongest scroll-stopper of the month: “How horse owners get home sooner after winter rides.”" },
-      source: "Meta Ads, 21–31 December 2026, as of 31 December. Early test budgets, so order counts are small. Client name withheld."
+      also: { b: "Best hook of the month:", t: "“How horse owners get home sooner after winter rides.” It had both the top hook rate and the top click-through rate." },
+      source: "Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests. Client name withheld."
     },
     lead: "An 8-figure e-commerce brand ran my AI video ads in its Black Friday / Cyber Monday testing campaign on Meta. These are the top numbers from that test.",
     window: "BFCM 2026 · Meta Ads · Creative test",
@@ -86,7 +86,7 @@ window.PORTFOLIO = {
         { ad: "Black Friday urgency", hook: "Hook 4", v: 10.97 },
         { ad: "Holiday gift-list UGC", hook: "Hook 1", v: 3.11 } ] }
     ],
-    ticker: ["10.97× ROAS", "5.20× ROAS", "$1,038 from one ad", "6.67% CTR", "52.1% hook rate", "3.11× ROAS", "8 hooks tested", "2 winning ads"],
+    ticker: ["10.97× ROAS", "5.20× ROAS", "6.67% CTR", "52.1% hook rate", "3.11× ROAS", "8 hooks tested", "2 winning ads"],
     source: "Meta Ads, BFCM testing campaign for an 8-figure e-commerce brand, ads launched 15 and 22 November 2026. Every figure is a real result from one hook variation."
   },
 
@@ -170,7 +170,7 @@ window.PORTFOLIO = {
 
   aboutStory: [
     "An AI video creator and graphic designer from Nueva Ecija, Philippines. I don't start with a prompt. I start with your customer: what makes them stop, what they doubt, and what makes them buy.",
-    "Then I plan every second: the hook, the script, and a storyboard you can approve. I generate the scenes, keep your product and characters consistent from shot to shot, and finish with voiceover, music and captions. I made paid-social ads for an 8-figure e-commerce brand, and today I'm the AI video ad strategist for an equestrian e-commerce brand, where one of my December ads turned $340 in spend into $1,038 in sales.",
+    "Then I plan every second: the hook, the script, and a storyboard you can approve. I generate the scenes, keep your product and characters consistent from shot to shot, and finish with voiceover, music and captions. I made paid-social ads for an 8-figure e-commerce brand, and today I'm the AI video ad strategist for an equestrian e-commerce brand, where my best December ad reached a 5.20× ROAS.",
     "Since 2021 I've also built user interfaces for enterprise brands at Accenture and Myridius. That's why the details in my ads hold up: clear hierarchy, consistent branding, and nothing left to chance."
   ],
 
@@ -1231,8 +1231,8 @@ window.PORTFOLIO = {
       kind: "Creative",
       points: [
         "Hired after a paid one-week trial. I now plan and produce 3 new AI video ads every weekday.",
-        "Top seller: $1,038.71 in sales from $340.45 in ad spend (3.05× ROAS, 6 orders).",
-        "Highest ROAS: 5.20×, with $482.15 in sales from $92.75 in ad spend on its first day live.",
+        "Steady winner: 3.05× ROAS over 5 days live, with a 58.75% hook rate and 3.34% CTR.",
+        "Highest ROAS: 5.20× on its first day live.",
         "Launched 24 ads in December 2026 across three products, each testing its own angle, hook and opening shot.",
         "Own the full loop: research, angle, hook, script and video, then read hook rate, CTR, CPC and ROAS to decide what to make next."
       ],
