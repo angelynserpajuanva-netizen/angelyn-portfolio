@@ -42,7 +42,7 @@ window.PORTFOLIO = {
      Keep every figure exactly as it appears in the ads dashboard. */
   results: {
     /* Winning ads, December 2026. Figures copied from the client's Meta Ads sheet (updated 31 Dec 2026).
-       video: add an MP4 name to show the ad inside the card, e.g. "horse-towel.mp4" (poster: the .webp). */
+       video / poster: the MP4 and cover shown in the card. meta: the ad's public Meta Ad Library link. */
     winners: {
       title: "My latest winning ads",
       lead: "I now work as an AI video ad strategist for an equestrian e-commerce brand. I find the angle, write the hook and make the ad, then read the numbers and build the next one. These are the best of the 24 ads I launched there in December 2026.",
@@ -53,13 +53,15 @@ window.PORTFOLIO = {
       ads: [
         { tag: "Steady winner · 5 days live", roas: "3.05×", name: "Horse-drying towel · how-to demo", hook: "Why horse owners do this before the blanket",
           stats: ["58.75% hook rate", "3.34% CTR"],
-          why: "It answers a question owners already ask every winter, and the towel is pulling water out of the coat in the first frame.", video: "", poster: "" },
+          why: "It answers a question owners already ask every winter, and the towel is pulling water out of the coat in the first frame.", video: "horse-towel-before-blanket.mp4", poster: "horse-towel-before-blanket.webp", meta: "https://www.facebook.com/ads/library/?id=1201323986192561" },
         { tag: "Highest ROAS of the month", roas: "5.20×", name: "Solar trough bubbler · claymation", hook: "Still breaking trough ice every morning?",
           stats: ["32.14% hook rate", "1.79% CTR", "First day live"],
-          why: "A clay split screen shows the chore on one side and the easy morning on the other, so the benefit is clear at a glance.", video: "", poster: "" }
+          why: "A clay split screen shows the chore on one side and the easy morning on the other, so the benefit is clear at a glance.", video: "trough-ice-claymation.mp4", poster: "trough-ice-claymation.webp", meta: "https://www.facebook.com/ads/library/?id=1849665143006934" },
+        { tag: "Best hook of the month", roas: "60.37%", unit: "hook rate", name: "Horse-drying towel · short story", hook: "How horse owners get home sooner after winter rides",
+          stats: ["4.57% CTR, best of the month"],
+          why: "It opens on a dripping horse at 9 PM, a moment every winter rider knows, then lets a bigger towel end the wait.", video: "horse-towel-home-sooner.mp4", poster: "horse-towel-home-sooner.webp", meta: "https://www.facebook.com/ads/library/?id=1674874770783873" }
       ],
-      also: { b: "Best hook of the month:", t: "“How horse owners get home sooner after winter rides.” It had both the top hook rate and the top click-through rate." },
-      source: "Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests. Client name withheld."
+      source: "Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests."
     },
     lead: "An 8-figure e-commerce brand ran my AI video ads in its Black Friday / Cyber Monday testing campaign on Meta. These are the top numbers from that test.",
     window: "BFCM 2026 · Meta Ads · Creative test",

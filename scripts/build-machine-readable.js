@@ -134,7 +134,7 @@ if (showreel) { L.push("## Showreel", "", "- [" + showreel.title + "](" + showre
 const W = D.results && D.results.winners;
 if (W) {
   L.push("## Results: " + W.title, "", W.lead, "");
-  W.ads.forEach((a) => L.push("- " + a.name + " (hook: " + a.hook + "): " + a.roas + " ROAS, " + a.stats.join(", ")));
+  W.ads.forEach((a) => L.push("- " + a.name + " (hook: " + a.hook + "): " + a.roas + " " + (a.unit || "ROAS") + ", " + a.stats.join(", ") + (a.video ? ". Video: " + abs(a.video) : "") + (a.meta ? ". Meta ad: " + a.meta : "")));
   L.push("- Best ROAS overall: 10.97× on a Black Friday ad for an 8-figure e-commerce brand", "", W.source, "");
 }
 if (json.workflow.length) {

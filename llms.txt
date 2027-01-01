@@ -23,11 +23,12 @@ Portfolio of 31 AI video projects. Every project below links to its direct video
 
 I now work as an AI video ad strategist for an equestrian e-commerce brand. I find the angle, write the hook and make the ad, then read the numbers and build the next one. These are the best of the 24 ads I launched there in December 2026.
 
-- Horse-drying towel · how-to demo (hook: Why horse owners do this before the blanket): 3.05× ROAS, 58.75% hook rate, 3.34% CTR
-- Solar trough bubbler · claymation (hook: Still breaking trough ice every morning?): 5.20× ROAS, 32.14% hook rate, 1.79% CTR, First day live
+- Horse-drying towel · how-to demo (hook: Why horse owners do this before the blanket): 3.05× ROAS, 58.75% hook rate, 3.34% CTR. Video: https://angelyn-portfolio.vercel.app/horse-towel-before-blanket.mp4. Meta ad: https://www.facebook.com/ads/library/?id=1201323986192561
+- Solar trough bubbler · claymation (hook: Still breaking trough ice every morning?): 5.20× ROAS, 32.14% hook rate, 1.79% CTR, First day live. Video: https://angelyn-portfolio.vercel.app/trough-ice-claymation.mp4. Meta ad: https://www.facebook.com/ads/library/?id=1849665143006934
+- Horse-drying towel · short story (hook: How horse owners get home sooner after winter rides): 60.37% hook rate, 4.57% CTR, best of the month. Video: https://angelyn-portfolio.vercel.app/horse-towel-home-sooner.mp4. Meta ad: https://www.facebook.com/ads/library/?id=1674874770783873
 - Best ROAS overall: 10.97× on a Black Friday ad for an 8-figure e-commerce brand
 
-Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests. Client name withheld.
+Meta Ads, 21–31 December 2026, as of 31 December. Results from early, small-budget tests.
 
 ## Production workflow
 

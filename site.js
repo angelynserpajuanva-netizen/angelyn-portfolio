@@ -395,10 +395,10 @@
         '<div class="w-ads">' + W.ads.map(function (x) {
           return '<article class="w-ad' + (x.video ? " has-video" : "") + '">' +
             (x.video ? '<video class="w-video" controls playsinline preload="none" controlslist="nodownload" poster="' + esc(x.poster) + '" src="' + esc(x.video) + '" aria-label="' + esc(x.name) + '"></video>' : "") +
-            '<div class="w-copy"><p class="w-tag">' + esc(x.tag) + '</p><p class="w-roas"><b>' + esc(x.roas) + "</b><span>ROAS</span></p>" +
+            '<div class="w-copy"><p class="w-tag">' + esc(x.tag) + '</p><p class="w-roas"><b>' + esc(x.roas) + "</b><span>" + esc(x.unit || "ROAS") + "</span></p>" +
             '<h4 class="w-hook">“' + esc(x.hook) + '”</h4><p class="w-name">' + esc(x.name) + "</p>" +
             '<ul class="w-stats">' + x.stats.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
-            '<p class="w-why">' + esc(x.why) + "</p></div></article>";
+            '<p class="w-why">' + esc(x.why) + "</p>" + (x.meta ? '<a class="btn btn-line w-meta" href="' + esc(x.meta) + '" target="_blank" rel="noopener"><span>See it on Meta</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>' : "") + "</div></article>";
         }).join("") + "</div>" +
         (W.also ? '<p class="w-also"><b>' + esc(W.also.b) + "</b> " + esc(W.also.t) + "</p>" : "") +
         '<p class="res-source">' + esc(W.source) + "</p>" +

@@ -1381,14 +1381,16 @@ body::after { display: none; }
 .w-totals div { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .w-totals dd { margin: 0; font: 900 clamp(2.25rem, 5.2vw, 4.25rem)/.9 var(--f-display); color: var(--accent); font-variant-numeric: tabular-nums; }
 .w-totals dt { font-size: .9375rem; color: var(--muted); }
-.w-ads { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.w-ads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .w-ad { display: grid; gap: 24px; padding: clamp(20px, 2.6vw, 32px); border-radius: 18px; border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.035); }
-.w-ad.has-video { grid-template-columns: minmax(0, 200px) minmax(0, 1fr); align-items: start; }
+.w-ad { align-content: start; }
+.w-copy { display: flex; flex-direction: column; align-items: flex-start; }
+.w-meta { margin-top: 20px; }
 .w-video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; background: #000; }
 .w-copy { min-width: 0; }
 .w-tag { display: inline-block; margin: 0 0 16px; padding: 6px 12px; border-radius: 999px; background: var(--gold); color: #1b1405; font-weight: 600; font-size: .875rem; }
-.w-roas { display: flex; align-items: baseline; gap: 12px; margin: 0 0 16px; }
-.w-roas b { font: 900 clamp(4rem, 9vw, 7rem)/.85 var(--f-display); font-variant-numeric: tabular-nums; }
+.w-roas { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin: 0 0 16px; }
+.w-roas b { font: 900 clamp(3.5rem, 5.4vw, 5rem)/.85 var(--f-display); font-variant-numeric: tabular-nums; }
 .w-roas span { font-size: 1.125rem; color: var(--muted); }
 .w-hook { margin: 0 0 6px; font: 600 1.25rem/1.35 var(--f-body, inherit); text-transform: none; letter-spacing: 0; }
 .w-name { margin: 0 0 20px; color: var(--muted); }
@@ -1397,5 +1399,5 @@ body::after { display: none; }
 .w-why { margin: 0; color: var(--muted); }
 .w-also { margin: 24px 0 0; font-size: 1.0625rem; } .w-also b { color: var(--accent); }
 @media (max-width: 900px) { .w-ads { grid-template-columns: minmax(0, 1fr); } .w-totals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 480px) { .w-ad.has-video { grid-template-columns: minmax(0, 1fr); } .w-video { max-width: 240px; } }
+@media (min-width: 600px) and (max-width: 900px) { .w-ad.has-video { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); } }
 .winners .res-source { color: var(--muted); }
