@@ -131,6 +131,12 @@ line("Location", meta.location);
 line("Availability", meta.availability);
 L.push("");
 if (showreel) { L.push("## Showreel", "", "- [" + showreel.title + "](" + showreel.videoUrl + ")", ""); }
+const W = D.results && D.results.winners;
+if (W) {
+  L.push("## Results: " + W.title, "", W.lead, "");
+  W.ads.forEach((a) => L.push("- " + a.name + " (hook: " + a.hook + "): " + a.roas + " ROAS, $" + a.spend + " ad spend, $" + a.sales + " sales, " + a.stats.join(", ")));
+  L.push("- Best ROAS overall: 10.97× on a Black Friday ad for an 8-figure e-commerce brand", "", W.source, "");
+}
 if (json.workflow.length) {
   L.push("## Production workflow", "");
   json.workflow.forEach((s) => L.push("- " + s.stage + " (" + s.tools.join(", ") + "): " + s.description));
@@ -139,7 +145,7 @@ if (json.workflow.length) {
 L.push("## Projects", "");
 projects.forEach((p, i) => {
   L.push("### " + (i + 1) + ". " + p.title, "");
-  line("Brand", p.brand || "Not named");
+  line("Brand", p.brand);
   line("Creative style", p.creativeStyle);
   line("Concept", p.concept);
   line("Description", p.description);
@@ -167,7 +173,7 @@ const indexHTML =
   "<ol>\n" +
   projects.map((p) =>
     '<li><article><h3>' + esc(p.title) + "</h3><dl>" +
-    field("Brand", p.brand || "Not named") +
+    field("Brand", p.brand) +
     field("Creative style", p.creativeStyle) +
     field("Description", p.description) +
     field("Concept", p.concept) +

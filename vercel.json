@@ -2,18 +2,115 @@
   "buildCommand": "node scripts/build-machine-readable.js",
   "outputDirectory": ".",
   "headers": [
-    { "source": "/llms.txt", "headers": [
-      { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-      { "key": "Access-Control-Allow-Origin", "value": "*" },
-      { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-    ] },
-    { "source": "/portfolio.json", "headers": [
-      { "key": "Content-Type", "value": "application/json; charset=utf-8" },
-      { "key": "Access-Control-Allow-Origin", "value": "*" },
-      { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-    ] },
-    { "source": "/robots.txt", "headers": [
-      { "key": "Content-Type", "value": "text/plain; charset=utf-8" }
-    ] }
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/portfolio.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/stepprs-:rest(.*)",
+      "destination": "/insoles-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/dgraca-:rest(.*)",
+      "destination": "/sparkling-wine-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/sunster-:rest(.*)",
+      "destination": "/tanner-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/facelove-everlove-:rest(.*)",
+      "destination": "/holiday-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/facelove-photo-:rest(.*)",
+      "destination": "/skincare-photo-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/revela-:rest(.*)",
+      "destination": "/:rest",
+      "permanent": false
+    },
+    {
+      "source": "/klyr-maninterview-:rest(.*)",
+      "destination": "/man-interview-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/nineone-ofw:rest(.*)",
+      "destination": "/car-rental-ofw:rest",
+      "permanent": false
+    },
+    {
+      "source": "/nineone:rest(-p\\.mp4|\\.mp4|\\.webp|\\.jpg)",
+      "destination": "/car-rental-christmas:rest",
+      "permanent": false
+    },
+    {
+      "source": "/shiesty-zip-:rest(.*)",
+      "destination": "/anti-social-:rest",
+      "permanent": false
+    },
+    {
+      "source": "/uhp-sample:rest(.*)",
+      "destination": "/wellness-sample:rest",
+      "permanent": false
+    },
+    {
+      "source": "/viva-blend:rest(.*)",
+      "destination": "/breakfast-blend:rest",
+      "permanent": false
+    },
+    {
+      "source": "/centrum-advance:rest(.*)",
+      "destination": "/multivitamin-breakfast:rest",
+      "permanent": false
+    }
   ]
 }
